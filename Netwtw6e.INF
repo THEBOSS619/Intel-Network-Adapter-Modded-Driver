@@ -560,7 +560,7 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
-HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
 
@@ -569,7 +569,7 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
-HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
 
@@ -1534,7 +1534,7 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
-HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
 
@@ -1543,7 +1543,7 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
-HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
 
