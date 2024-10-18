@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 08/15/2024,23.70.4.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 09/03/2024,23.80.0.7 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -225,7 +225,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_00B08086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_00B48086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_16711A56 ; AX_6G
-%NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_16721A56 ; AX_6G
+%NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16721A56 ; AX_6G
 %NIC_1690s_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16911A56 ; AX_6G
 %NIC_1690i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16921A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_40908086 ; AX_6G
@@ -462,7 +462,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_16711A56 ; AX_6G
-%NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_16721A56 ; AX_6G
+%NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16721A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7AF0&SUBSYS_40908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7E40&SUBSYS_00908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7E40&SUBSYS_00948086 ; AX_6G
@@ -804,7 +804,7 @@ HKR,,HePhyCapabilitiesDword0,0x10001,0x42300E
 HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
-HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -813,7 +813,7 @@ HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 
 HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
-HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -1337,7 +1337,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1611,7 +1611,7 @@ FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX
+AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -1638,7 +1638,7 @@ FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_201_2x2_AX
+AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -1665,7 +1665,7 @@ FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX
+AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2350,7 +2350,7 @@ HKR,,HePhyCapabilitiesDword0,0x10001,0x42300E
 HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
-HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -2367,7 +2367,7 @@ HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 
 HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
-HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -2779,7 +2779,7 @@ HKR,,DriverDesc,0,%NIC_1690i_2x2_AX_6G%
 ; English (default)
 
 [Strings]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -2871,7 +2871,7 @@ NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
 NIC_1650i_2x2_AX             = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW)"
 
 [Strings.0401]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -2963,7 +2963,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Simplified)
 
 [Strings.0804]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3055,7 +3055,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Traditional)
 
 [Strings.0404]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3147,7 +3147,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Hong Kong)
 
 [Strings.0C04]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3239,7 +3239,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Czech (Czechia)
 
 [Strings.0405]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3331,7 +3331,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Danish (Denmark)
 
 [Strings.0406]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3423,7 +3423,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; German (Germany)
 
 [Strings.0407]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3515,7 +3515,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Greek (Greece)
 
 [Strings.0408]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3607,7 +3607,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Spanish (Spain)
 
 [Strings.0C0A]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3699,7 +3699,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Finnish (Finland)
 
 [Strings.040B]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3791,7 +3791,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; French (France)
 
 [Strings.040C]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3883,7 +3883,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Hebrew (Israel)
 
 [Strings.040D]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -3975,7 +3975,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Hungarian (Hungary)
 
 [Strings.040E]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4067,7 +4067,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Italian (Italy)
 
 [Strings.0410]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4159,7 +4159,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Japanese (Japan)
 
 [Strings.0411]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4251,7 +4251,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Korean (Korea)
 
 [Strings.0412]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4343,7 +4343,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Dutch (Netherlands)
 
 [Strings.0413]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4435,7 +4435,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Norwegian Bokmål (Norway)
 
 [Strings.0414]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4527,7 +4527,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Polish (Poland)
 
 [Strings.0415]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4619,7 +4619,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Portuguese (Brazil)
 
 [Strings.0416]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4711,7 +4711,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Portuguese (Portugal)
 
 [Strings.0816]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4803,7 +4803,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Russian (Russia)
 
 [Strings.0419]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -4895,83 +4895,83 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Swedish (Sweden)
 
 [Strings.041D]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
 PROVIDER_NAME                = "Intel"
 COMPANY_NAME                 = "Intel Corporation"
-NIC_Service_DispName_WINT_64 = "Kortdrivrutin för Windows 10 64-bitars Intel(R) Wireless"
-RECOMMENDED_CHANNEL24_STR    = "Ad hoc-kanal 802.11b/g"
-RECOMMENDED_CHANNEL52_STR    = "Ad hoc-kanal 802.11a"
-RECOMMENDED_BAND             = "Ad hoc Standard trådlöst läge"
-IBSS_TX_POWER_STR            = "Överföringsenergi"
-ROAMING_AGGRESSIVENESS_STR   = "Roaming-aggressivitet"
-ADHOC_POWER_MANAGEMENT_STR   = "Energisparfunktioner för ad hoc"
-ADHOC_QOS_MODE_STR           = "Ad Hoc QoS-läge"
-MIXED_MODE_PROTECTION_STR    = "Skydd för blandat läge"
-THROUGHPUT_ENHANCEMENT_STR   = "Genomflödesförbättring"
-WIRELESS_MODE_STR            = "802.11a/b/g Trådlöst läge"
-WIRELESS_MODE_A              = "5 GHz 802.11a"
-WIRELESS_MODE_B              = "2,4 GHz 802.11b"
-WIRELESS_MODE_G              = "2,4 GHz 802.11g"
-WIRELESS_MODE_BG             = "2,4 GHz 802.11b/g"
+NIC_Service_DispName_WINT_64 = "Intel(R) Wireless Adapter Driver for Windows 10 - 64 Bit"
+RECOMMENDED_CHANNEL24_STR    = "Ad Hoc Channel 802.11b/g"
+RECOMMENDED_CHANNEL52_STR    = "Ad Hoc Channel 802.11a"
+RECOMMENDED_BAND             = "Ad Hoc Default Wireless Mode"
+IBSS_TX_POWER_STR            = "Transmit Power"
+ROAMING_AGGRESSIVENESS_STR   = "Roaming Aggressiveness"
+ADHOC_POWER_MANAGEMENT_STR   = "Ad Hoc Power Management"
+ADHOC_QOS_MODE_STR           = "Ad Hoc QoS Mode"
+MIXED_MODE_PROTECTION_STR    = "Mixed Mode Protection"
+THROUGHPUT_ENHANCEMENT_STR   = "Throughput Enhancement"
+WIRELESS_MODE_STR            = "802.11a/b/g Wireless Mode"
+WIRELESS_MODE_A              = "5GHz  802.11a"
+WIRELESS_MODE_B              = "2.4GHz 802.11b"
+WIRELESS_MODE_G              = "2.4GHz 802.11g"
+WIRELESS_MODE_BG             = "2.4GHz 802.11b/g"
 WIRELESS_MODE_AG             = "Dual Band 802.11a/g"
 WIRELESS_MODE_ABG            = "Dual Band 802.11a/b/g"
-PREFERRED_BAND_STR           = "Förvalt band"
-CHANNELWIDTH52               = "Kanalbredd för 5 GHz"
-CHANNELWIDTH6                = "Kanalbredd för 6 GHz"
-CHANNELWIDTH24               = "Kanalbredd för 2,4 GHz"
-TGnMode                      = "802.11n Trådlöst läge"
-11N_AC_MODE                  = "802.11n/ac Trådlöst läge"
-11N_AX_MODE                  = "802.11n/ac/ax Trådlöst läge"
-11N_BE_MODE                  = "802.11n/ac/ax/be Trådlöst läge"
+PREFERRED_BAND_STR           = "Preferred Band"
+CHANNELWIDTH6                = "Channel Width for 6GHz"
+CHANNELWIDTH52               = "Channel Width for 5GHz"
+CHANNELWIDTH24               = "Channel Width for 2.4GHz"
+TGnMode                      = "802.11n Wireless Mode"
+11N_AC_MODE                  = "802.11n/ac Wireless Mode"
+11N_AX_MODE                  = "802.11n/ac/ax Wireless Mode"
+11N_BE_MODE                  = "802.11n/ac/ax/be Wireless Mode"
 11BE_ENABLED_STR             = "802.11be"
 11AX_ENABLED_STR             = "802.11ax"
 VHT_ENABLED_STR              = "802.11ac"
 HT_ENABLED_STR               = "802.11n"
 BTHSMode                     = "Bluetooth(R) AMP"
-FAT_CHANNEL_TOLERANT         = "Inkompatibel med 40 MHz-kanal"
-LOWEST_STR                   = "Lägsta"
-MEDIUM_LOW_STR               = "Medel-låg"
-MEDIUM_STR                   = "Medel"
-MEDIUM_HIGH_STR              = "Medel-hög"
-HIGHEST_STR                  = "Högsta"
-DISABLED_STR                 = "Inaktiverad"
-ENABLED_STR                  = "Aktiverad"
-MAXIMUM_POWER_SAVING_STR     = "Max. energibesparing"
-NOISY_ENVIRONMENT_STR        = "Miljö med störningar"
+FAT_CHANNEL_TOLERANT         = "Fat Channel Intolerant"
+LOWEST_STR                   = "Lowest"
+MEDIUM_LOW_STR               = "Medium-low"
+MEDIUM_STR                   = "Medium"
+MEDIUM_HIGH_STR              = "Medium-High"
+HIGHEST_STR                  = "Highest"
+DISABLED_STR                 = "Disabled"
+ENABLED_STR                  = "Enabled"
+MAXIMUM_POWER_SAVING_STR     = "Maximum Power Savings"
+NOISY_ENVIRONMENT_STR        = "Noisy Environment"
 WMM_STR                      = "WMM"
-CTS_TO_SELF_ENABLED_STR      = "CTS-till-själv aktiverat"
-RTS_CTS_ENABLED_STR          = "RTS/CTS aktiverat"
+CTS_TO_SELF_ENABLED_STR      = "CTS-to-self Enabled"
+RTS_CTS_ENABLED_STR          = "RTS/CTS Enabled"
 AUTO_STR                     = "Auto"
-CHANNELWIDTH20ONLY           = "20 MHz"
+CHANNELWIDTH20ONLY           = "20 MHz Only"
 CHANNELWIDTHAUTO             = "Auto"
-WMM_DISABLED_STR             = "WMM inaktiverad"
-WMM_ENABLED_STR              = "WMM aktiverad"
-NO_PREFERECE_STR             = "Ingen inställning"
-PREFER_24_BAND_STR           = "Föredra 2,4 GHz-bandet"
-PREFER_52_BAND_STR           = "Föredrar 5 GHz-bandet"
-PREFER_6_BAND_STR            = "Föredrar 6 GHz-bandet"
-PREFER_52_6_BAND_STR         = "5 GHz + 6 GHz-bandet föredras"
-WAKE_ON_MAGIC_PACKET         = "Aktivera vid Magic Packet"
-WAKE_ON_PATTERN_MATCH        = "Aktivering vid mönstermatchning"
-PM_WIFI_REKEY_OFFLOAD        = "GTK-nyckeluppdatering för WoWLAN"
-PM_ARP_OFFLOAD               = "ARP-avbelastning för WoWLAN"
-PM_NS_OFFLOAD                = "NS-avbelastning för WoWLAN"
-DEVICE_SLEEP_ON_DISCONNECT   = "Viloläge vid WoWLAN-frånkoppling"
-PACKET_COALESCING            = "Paketsammanslagning"
-U_APSD_SUPPORT               = "Support för U-APSD"
-THROUGHPUTBOOSTER_STR        = "Genomflödesbooster"
-MIMO_POWER_SAVE_MODE_STR     = "MIMO - Energisparläge"
+WMM_DISABLED_STR             = "WMM Disabled"
+WMM_ENABLED_STR              = "WMM Enabled"
+NO_PREFERECE_STR             = "No Preference"
+PREFER_24_BAND_STR           = "Prefer 2.4GHz band"
+PREFER_52_BAND_STR           = "Prefer 5GHz band"
+PREFER_6_BAND_STR            = "Prefer 6GHz band"
+PREFER_52_6_BAND_STR         = "Prefer 5GHz + 6GHz band"
+WAKE_ON_MAGIC_PACKET         = "Wake on Magic Packet"
+WAKE_ON_PATTERN_MATCH        = "Wake on Pattern Match"
+PM_WIFI_REKEY_OFFLOAD        = "GTK rekeying for WoWLAN"
+PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
+PM_NS_OFFLOAD                = "NS offload for WoWLAN"
+DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
+PACKET_COALESCING            = "Packet Coalescing"
+U_APSD_SUPPORT               = "U-APSD support"
+THROUGHPUTBOOSTER_STR        = "Throughput Booster"
+MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
-NO_MIMO_STR                  = "Statisk SMPS"
-RTS_BEFORE_MIMO_STR          = "Dynamisk SMPS"
-NO_RTS_BEFORE_MIMO_STR       = "Ingen SMPS"
-DOUBLECONNECTTECHNOLOGY_STR  = "Teknologi för dubbla anslutningar"
-SOURCEDISK1                  = "Installationsdisk Intel(R) Wireless"
-UHB_BAND_SUPPORTED_STR       = "Ultrahögt band (6 GHz)"
-HUMAN_PRESENCE_DETECTION_STR = "Detektering av mänsklig närvaro"
+NO_MIMO_STR                  = "Static SMPS"
+RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
+NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
+SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
+UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
+HUMAN_PRESENCE_DETECTION_STR = "Human Presence Detection"
 NIC_1690i_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1690i 160MHz Wireless Network Adapter (411NGW)"
 NIC_1690s_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1690s 160MHz Wireless Network Adapter (411D2W)"
 NIC_1675i_2x2_AX_6G          = "Intel Ultra Killer(R) Wi-Fi 6E AX1675i 160MHz Wireless Network Adapter (211NGW)"
@@ -4987,7 +4987,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Thai (Thailand)
 
 [Strings.041E]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -5079,7 +5079,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Turkish (Türkiye)
 
 [Strings.041F]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
@@ -5171,7 +5171,7 @@ NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Ukrainian (Ukraine)
 
 [Strings.0422]
-NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
+NIC_1775x_2x2_BE             = "Intel(R) Ultra Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
 NIC_1775w_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750w 320MHz Wireless Network Adapter (BE200D2W)"
 NIC_202_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE202 160MHz"
 NIC_200_2x2_BE               = "Intel(R) Ultra Killer(R) 7 BE200 320MHz"
