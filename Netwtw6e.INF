@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 07/21/2024,23.70.0.6 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 08/08/2024,23.70.3.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -30,6 +30,8 @@ CatalogFile          = Netwtw6e.cat
 %COMPANY_NAME%       = Device, NTamd64.10.0...17735,NTamd64.10.0...21262
 
 [Device.NTamd64.10.0...17735]
+%NIC_201_2x2_AX%     = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_34F0&SUBSYS_00748086 ; AX
+%NIC_200_2x2_AX%     = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2723&SUBSYS_00848086 ; AX
 %NIC_200_2x2_BE%     = Install_GEN_BLZ_GaP_200_BE_2x2_WinT , PCI\VEN_8086&DEV_272B&SUBSYS_00F08086 ; BE
 %NIC_200_2x2_BE%     = Install_GEN_BLZ_GaP_200_BE_2x2_WinT , PCI\VEN_8086&DEV_272B&SUBSYS_00F48086 ; BE
 %NIC_202_2x2_BE%     = Install_GEN_BLZ_MtP2_202_BE_2x2_WinT , PCI\VEN_8086&DEV_272B&SUBSYS_02F48086 ; BE
@@ -60,7 +62,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1690i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_16921A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_40908086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_40B08086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_009C8086 ; AX_6G
@@ -85,7 +87,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40908086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40B08086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7A70&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7A70&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_009C8086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00B08086 ; AX_6G
@@ -118,7 +120,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1675i_2x2_AX_6G% = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16721A56 ; AX_6G
 %NIC_1690s_2x2_AX_6G% = Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16911A56 ; AX_6G
 %NIC_1690i_2x2_AX_6G% = Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16921A56 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_40908086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7E40&SUBSYS_40908086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_40B08086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_00908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_00948086 ; AX_6G
@@ -134,6 +136,8 @@ CatalogFile          = Netwtw6e.cat
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_40B08086 ; AX_6G
 
 [Device.NTamd64.10.0...21262]
+%NIC_201_2x2_AX%     = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_34F0&SUBSYS_00748086 ; AX
+%NIC_200_2x2_AX%     = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2723&SUBSYS_00848086 ; AX
 %NIC_200_2x2_BE%     = Install_GEN_BLZ_GaP_200_BE_2x2_WinA , PCI\VEN_8086&DEV_272B&SUBSYS_00F08086 ; BE
 %NIC_200_2x2_BE%     = Install_GEN_BLZ_GaP_200_BE_2x2_WinA , PCI\VEN_8086&DEV_272B&SUBSYS_00F48086 ; BE
 %NIC_202_2x2_BE%     = Install_GEN_BLZ_MtP2_202_BE_2x2_WinA , PCI\VEN_8086&DEV_272B&SUBSYS_02F48086 ; BE
@@ -194,7 +198,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1675s_2x2_AX_6G% = Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_16711A56 ; AX_6G
 %NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F0&SUBSYS_16721A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_40908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_009C8086 ; AX_6G
@@ -209,7 +213,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_16721A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7A70&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7A70&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_16711A56 ; AX_6G
@@ -228,7 +232,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_211_2x2_AX_6G%   = Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_MAG_GfP2_1675s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16711A56 ; AX_6G
 %NIC_1675i_2x2_AX_6G% = Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16721A56 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_40908086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7E40&SUBSYS_40908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_00908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_00988086 ; AX_6G
@@ -569,6 +573,15 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
+HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
+HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
+
+[MSI_NDIS_magnetar_Fix.reg_14]
+HKR, "Interrupt Management", 0x00000010
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 2
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -1226,7 +1239,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.PnPFilterRegistration.HW
-AddReg               = MSI_NDIS_magnetar.reg_14
+AddReg               = MSI_NDIS_magnetar_Fix.reg_14
 
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
@@ -1279,7 +1292,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G,RegSec_Riv_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -1543,6 +1556,15 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 5
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
+HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
+HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
+
+[MSI_NDIS_magnetar_Fix.reg_14]
+HKR, "Interrupt Management", 0x00000010
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
+HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 2
 HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
@@ -2025,13 +2047,15 @@ HUMAN_PRESENCE_DETECTION_STR = "Human Presence Detection"
 ; Arabic (Saudi Arabia)
 NIC_1690i_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1690i 160MHz Wireless Network Adapter (411NGW)"
 NIC_1690s_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1690s 160MHz Wireless Network Adapter (411D2W)"
-NIC_1675i_2x2_AX_6G          = "Intel Ultra Intel Ultra Killer(R) Wi-Fi 6E AX1675i 160MHz Wireless Network Adapter (211NGW)"
+NIC_1675i_2x2_AX_6G          = "Intel Ultra Killer(R) Wi-Fi 6E AX1675i 160MHz Wireless Network Adapter (211NGW)"
 NIC_1675s_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675s 160MHz Wireless Network Adapter (211D2W)"
 NIC_411_2x2_AX_6G            = "Intel(R) Wi-Fi 6E AX411 160MHz"
 NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
 
 [Strings.0401]
 NIC_1775x_2x2_BE             = "Killer(TM) Wi-Fi 7 BE1750x 320MHz Wireless Network Adapter (BE200NGW)"
@@ -2120,6 +2144,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Simplified)
 
 [Strings.0804]
@@ -2209,6 +2235,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Traditional)
 
 [Strings.0404]
@@ -2298,6 +2326,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Chinese (Hong Kong)
 
 [Strings.0C04]
@@ -2387,6 +2417,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Czech (Czechia)
 
 [Strings.0405]
@@ -2476,6 +2508,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Danish (Denmark)
 
 [Strings.0406]
@@ -2565,6 +2599,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; German (Germany)
 
 [Strings.0407]
@@ -2654,6 +2690,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Greek (Greece)
 
 [Strings.0408]
@@ -2743,6 +2781,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Spanish (Spain)
 
 [Strings.0C0A]
@@ -2832,6 +2872,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Finnish (Finland)
 
 [Strings.040B]
@@ -2921,6 +2963,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; French (France)
 
 [Strings.040C]
@@ -3010,6 +3054,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Hebrew (Israel)
 
 [Strings.040D]
@@ -3099,6 +3145,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Hungarian (Hungary)
 
 [Strings.040E]
@@ -3188,6 +3236,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Italian (Italy)
 
 [Strings.0410]
@@ -3277,6 +3327,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Japanese (Japan)
 
 [Strings.0411]
@@ -3366,6 +3418,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Korean (Korea)
 
 [Strings.0412]
@@ -3455,6 +3509,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Dutch (Netherlands)
 
 [Strings.0413]
@@ -3544,6 +3600,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Norwegian Bokmål (Norway)
 
 [Strings.0414]
@@ -3633,6 +3691,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Polish (Poland)
 
 [Strings.0415]
@@ -3722,6 +3782,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Portuguese (Brazil)
 
 [Strings.0416]
@@ -3811,6 +3873,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Portuguese (Portugal)
 
 [Strings.0816]
@@ -3900,6 +3964,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Russian (Russia)
 
 [Strings.0419]
@@ -3989,6 +4055,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Swedish (Sweden)
 
 [Strings.041D]
@@ -4078,6 +4146,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Thai (Thailand)
 
 [Strings.041E]
@@ -4167,6 +4237,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Turkish (Türkiye)
 
 [Strings.041F]
@@ -4256,6 +4328,8 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 ; Ukrainian (Ukraine)
 
 [Strings.0422]
@@ -4345,4 +4419,6 @@ NIC_211_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX211 160MHz"
 NIC_1675x_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675x 160MHz Wireless Network Adapter (210NGW)"
 NIC_1675w_2x2_AX_6G          = "Killer(R) Wi-Fi 6E AX1675w 160MHz Wireless Network Adapter (210D2W)"
 NIC_210_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX210 160MHz"
+NIC_201_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX201 160MHz"
+NIC_200_2x2_AX               = "Intel(R) Ultra Killer(R) Wi-Fi 6 AX200 160MHz"
 
