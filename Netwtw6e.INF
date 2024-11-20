@@ -188,7 +188,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7740&SUBSYS_40908086 ; AX_6G
 %NIC_201_2x2_BE%      = Install_GEN_BLZ_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_40E08086 ; BE
 %NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_00208086 ; AX_6G
-%NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_00248086 ; AX_6G
+%NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_00248086 ; AX_6G
 %NIC_1675w_2x2_AX_6G% = Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_16731A56 ; AX_6G
 %NIC_1675x_2x2_AX_6G% = Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_16741A56 ; AX_6G
 %NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_20208086 ; AX_6G
@@ -210,7 +210,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F0&SUBSYS_40908086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_40B08086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_009C8086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_00B08086 ; AX_6G
@@ -281,6 +281,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1690i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_16921A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7F70&SUBSYS_40908086 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_40B08086 ; AX_6G
+%NIC_1650i_2x2_AX%      = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_2723&SUBSYS_16541A56 ; AX
 
 [Device.NTamd64.10.0...21262]
 %NIC_201_2x2_BE%      = Install_GEN_BLZ_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00E08086 ; BE
@@ -405,7 +406,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_201_2x2_AX% = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_02748086 ; AX_no_160
 %NIC_1650i_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_16511A56 ; AX
 %NIC_1650i_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_16521A56 ; AX
-%NIC_1650i_2x2_AX%      = Install_RIV_QSR_HrP2_200i_AX_2x2_WinT , PCI\VEN_8086&DEV_2723&SUBSYS_16541A56 ; AX
+%NIC_1650i_2x2_AX%      = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_2723&SUBSYS_16541A56 ; AX
 %NIC_201_2x2_AX%        = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_20748086 ; AX
 %NIC_201_2x2_AX%        = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_40708086 ; AX
 %NIC_101_1x1_AX_no_160% = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_42448086 ; AX_no_160
@@ -489,7 +490,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1690i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7F70&SUBSYS_16921A56 ; AX_6G
 %NIC_411_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7F70&SUBSYS_40B08086 ; AX_6G
 %NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_00208086 ; AX_6G
-%NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_00248086 ; AX_6G
+%NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_00248086 ; AX_6G
 %NIC_1675w_2x2_AX_6G% = Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_16731A56 ; AX_6G
 %NIC_1675x_2x2_AX_6G% = Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_2725&SUBSYS_16741A56 ; AX_6G
 %NIC_210_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_2725&SUBSYS_20208086 ; AX_6G
@@ -506,7 +507,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1675i_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F0&SUBSYS_16721A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F0&SUBSYS_40908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_51F1&SUBSYS_16711A56 ; AX_6G
@@ -1531,7 +1532,7 @@ HKR,,DriverDesc,0,%NIC_1750i_2x2_BE%
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14_Dis
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1575,7 +1576,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1663,7 +1664,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14_Dis
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2706,14 +2707,6 @@ HKR, Ndi\Params\Is6GhzBandSupported\enum,      "1",         0,  %ENABLED_STR%
 HKR, Ndi\Params\DualBssEnable,                 ParamDesc,   0, %DOUBLECONNECTTECHNOLOGY_STR%
 HKR, Ndi\Params\DualBssEnable,                 Type,        2, "enum"
 HKR, Ndi\Params\DualBssEnable,                 Default,     2, "1" ; enabled
-HKR, Ndi\Params\DualBssEnable,                 Optional,    2, "0"
-HKR, Ndi\Params\DualBssEnable\enum,            "0",         0, %DISABLED_STR%
-HKR, Ndi\Params\DualBssEnable\enum,            "1",         0, %ENABLED_STR%
-
-[Reg_NDI_CDB_14_Dis]
-HKR, Ndi\Params\DualBssEnable,                 ParamDesc,   0, %DOUBLECONNECTTECHNOLOGY_STR%
-HKR, Ndi\Params\DualBssEnable,                 Type,        2, "enum"
-HKR, Ndi\Params\DualBssEnable,                 Default,     2, "0" ; disabled
 HKR, Ndi\Params\DualBssEnable,                 Optional,    2, "0"
 HKR, Ndi\Params\DualBssEnable\enum,            "0",         0, %DISABLED_STR%
 HKR, Ndi\Params\DualBssEnable\enum,            "1",         0, %ENABLED_STR%
