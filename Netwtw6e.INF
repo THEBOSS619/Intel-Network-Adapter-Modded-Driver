@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 09/27/2024,23.90.0.2 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 11/11/2024,23.100.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
