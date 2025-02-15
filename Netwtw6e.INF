@@ -133,7 +133,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_16521A56 ; AX
-%NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_16521A56 ; AX
+%NIC_1650i_2x2_AX%    = Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e , PCI\VEN_8086&DEV_7A70&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_16521A56 ; AX
@@ -421,7 +421,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_51F0&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_51F1&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_16521A56 ; AX
-%NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_16521A56 ; AX
+%NIC_1650i_2x2_AX%    = Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e , PCI\VEN_8086&DEV_7A70&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7AF0&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7E40&SUBSYS_16521A56 ; AX
 %NIC_1650i_2x2_AX%    = Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT , PCI\VEN_8086&DEV_7F70&SUBSYS_16521A56 ; AX
@@ -1067,6 +1067,14 @@ ErrorControl         = 1 ;%SERVICE_ERROR_NORMAL%
 ServiceBinary        = %13%\Netwaw16.sys
 LoadOrderGroup       = NDIS
 
+[NIC_Service_14_WinT_non_6e]
+DisplayName          = "___" %NIC_Service_DispName_WINT_64%
+ServiceType          = 1 ;%SERVICE_KERNEL_DRIVER%
+StartType            = 3 ;%SERVICE_DEMAND_START%
+ErrorControl         = 1 ;%SERVICE_ERROR_NORMAL%
+ServiceBinary        = %12%\Netwtw14.sys
+LoadOrderGroup       = NDIS
+
 [SourceDisksNames]
 1                    = %SOURCEDISK1%,,
 
@@ -1100,6 +1108,22 @@ CopyFiles_Driver_14_WinT     = 13; Driver Store
 CopyFiles_IHV_Router_14_WinT = 13; Driver Store
 CopyFiles_Driver_14_WinA     = 13; Driver Store
 CopyFiles_IHV_Router_14_WinA = 13; Driver Store
+CopyFiles_Driver_14_WinT_non_6e     = 12 ; Windows\System32\Drivers
+CopyFiles_IHV_Router_14_WinT_non_6e = 11 ; Windows\System32
+
+[CopyFiles_Driver_14_WinT_non_6e]
+Netwtw14.sys,,,2
+netwfw14.dat,,,2
+
+[CopyFiles_IHV_Router_14_WinT_non_6e]
+IntelIHVRouter14.dll,,,2
+
+[Common_EventLog_14_WinT_non_6e]
+AddReg               = Reg_CommonAddEventLog_14_WinT_non_6e
+
+[Reg_CommonAddEventLog_14_WinT_non_6e]
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%SystemRoot%%\System32\Drivers\Netwtw14.sys"
+HKR,, TypesSupported,   0x00010001, 7
 
 [CopyFiles_Driver_16_WinT]
 Netwtw16.sys,,,2
@@ -1178,7 +1202,7 @@ HKR,,CLSGUID,0,"{21a4c8f1-1e96-4928-963a-d96e9679be22}"
 HKR,,CLSGUID,0,"{7383611c-559d-4587-a25b-6a2aea1461d8}"
 
 [Reg_NDI_FMP2_16]
-+HKR,,CLSGUID,0,"{429207be-f78a-4e29-8fa5-c6fec17377c6}"
+HKR,,CLSGUID,0,"{429207be-f78a-4e29-8fa5-c6fec17377c6}"
 
 [Reg_2x2_16]
 HKR,,FixedSupportedHtRates,0x10001,0x0000FFFF
@@ -2209,6 +2233,30 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
+
+[Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e]
+Include              = netvwifibus.inf
+Needs                = VWiFiBus.CopyFiles
+DelReg               = DelReg_Common_14
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,RegSec_Riv_14,Reg_NDI_HRP2_14,Reg_NIC_1650i_2x2_AX
+Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
+BusType              = 5    ; PCI bus
+CopyFiles            = CopyFiles_Driver_14_WinT_non_6e,CopyFiles_IHV_Router_14_WinT_non_6e
+*IfType              = 71   ; IF_TYPE_IEEE80211
+*MediaType           = 16   ; NdisMediumNative802_11
+*PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
+
+
+[Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e.HW]
+Include              = netvwifibus.inf
+Needs                = VWiFiBus.PnPFilterRegistration.HW
+AddReg               = MSI_NDIS_solar.reg_14
+
+
+[Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e.Services]
+Include              = netvwifibus.inf
+Needs                = VWiFiBus.Services
+AddService           = Netwtw14, 2,NIC_Service_14_WinT_non_6e,Common_EventLog_14_WinT_non_6e
 
 [Install_RIV_QSR_HrP2_201i_AX_2x2_WinT]
 FeatureScore         = 0xFC
