@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 01/02/2025,23.110.0.5 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 03/20/2025,23.130.0.6 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -552,7 +552,7 @@ CatalogFile          = Netwtw6e.cat
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -567,7 +567,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -575,7 +575,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -583,7 +583,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -598,7 +598,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -606,7 +606,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -614,7 +614,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -629,7 +629,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -637,7 +637,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -645,7 +645,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -660,7 +660,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -668,7 +668,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -676,7 +676,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -691,7 +691,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -699,7 +699,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -707,7 +707,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -722,7 +722,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -730,7 +730,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -738,7 +738,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -753,7 +753,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -761,7 +761,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -769,7 +769,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -784,7 +784,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -792,7 +792,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -800,7 +800,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -815,7 +815,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -823,7 +823,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -831,7 +831,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
@@ -846,7 +846,7 @@ CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_blazar_legacy.reg_16
@@ -854,7 +854,7 @@ AddReg               = MSI_NDIS_blazar_legacy.reg_16
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
@@ -877,7 +877,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA.Services]
@@ -904,7 +904,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA.Services]
@@ -931,7 +931,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA.Services]
@@ -958,7 +958,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA.Services]
@@ -988,7 +988,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA.Services]
@@ -1015,7 +1015,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA.Services]
@@ -1042,7 +1042,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA.Services]
@@ -1659,7 +1659,7 @@ HKR,,DriverDesc,0,%NIC_1750i_2x2_BE%
 [Install_GEN_SLR_TyP_210_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1674,7 +1674,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_SLR_TyP_210_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1682,7 +1682,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_GEN_SLR_TyP_210_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1690,7 +1690,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1705,7 +1705,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1713,7 +1713,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1721,7 +1721,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1736,7 +1736,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1744,7 +1744,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1752,7 +1752,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1767,7 +1767,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar_Fix.reg_14
@@ -1775,7 +1775,7 @@ AddReg               = MSI_NDIS_solar_Fix.reg_14
 [Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1783,7 +1783,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1798,7 +1798,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1806,7 +1806,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1814,7 +1814,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1829,7 +1829,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1837,7 +1837,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1845,7 +1845,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1860,7 +1860,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar_Fix.reg_14
@@ -1868,7 +1868,7 @@ AddReg               = MSI_NDIS_solar_Fix.reg_14
 [Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1876,7 +1876,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1891,7 +1891,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1899,7 +1899,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1907,7 +1907,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1922,7 +1922,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -1930,7 +1930,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1938,7 +1938,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1953,7 +1953,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
@@ -1961,7 +1961,7 @@ AddReg               = MSI_NDIS_magnetar.reg_14
 [Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -1969,7 +1969,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -1984,7 +1984,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
@@ -1992,7 +1992,7 @@ AddReg               = MSI_NDIS_magnetar.reg_14
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2000,7 +2000,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_MAG_GfP2_1675s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -2015,7 +2015,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_MAG_GfP2_1675s_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
@@ -2023,7 +2023,7 @@ AddReg               = MSI_NDIS_magnetar.reg_14
 [Install_RIV_MAG_GfP2_1675s_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2031,7 +2031,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -2046,7 +2046,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar_Fix.reg_14
@@ -2054,7 +2054,7 @@ AddReg               = MSI_NDIS_magnetar_Fix.reg_14
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2062,7 +2062,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -2077,7 +2077,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
@@ -2085,7 +2085,7 @@ AddReg               = MSI_NDIS_magnetar.reg_14
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2093,7 +2093,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
@@ -2108,7 +2108,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
@@ -2116,7 +2116,7 @@ AddReg               = MSI_NDIS_magnetar.reg_14
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2139,7 +2139,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_solar_Fix.reg_14
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA.Services]
@@ -2166,7 +2166,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_solar.reg_14
 
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA.Services]
@@ -2193,7 +2193,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_solar.reg_14
 
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA.Services]
@@ -2206,7 +2206,7 @@ KmdfService          = Netwaw14,Wdf_14
 FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
@@ -2221,7 +2221,7 @@ CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
 [Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_quasar.reg_10
@@ -2229,7 +2229,7 @@ AddReg               = MSI_NDIS_quasar.reg_10
 [Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
@@ -2262,7 +2262,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT_non_6e,Common_EventLog_14
 FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
@@ -2277,7 +2277,7 @@ CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
 [Install_RIV_QSR_HrP2_201i_AX_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_quasar.reg_10
@@ -2285,7 +2285,7 @@ AddReg               = MSI_NDIS_quasar.reg_10
 [Install_RIV_QSR_HrP2_201i_AX_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
@@ -2293,11 +2293,11 @@ AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
 [Install_GEN_SLR_HrP2_201_AX_2x2_WinT]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX
+AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2309,7 +2309,7 @@ CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 [Install_GEN_SLR_HrP2_201_AX_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_solar.reg_14
@@ -2318,7 +2318,7 @@ AddReg               = MSI_NDIS_solar.reg_14
 [Install_GEN_SLR_HrP2_201_AX_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
@@ -2327,7 +2327,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 FeatureScore         = 0xFC
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
@@ -2342,7 +2342,7 @@ CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
 [Install_RIV_QSR_HrP2_200i_AX_2x2_WinT.HW]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = MSI_NDIS_quasar.reg_10
@@ -2350,7 +2350,7 @@ AddReg               = MSI_NDIS_quasar.reg_10
 [Install_RIV_QSR_HrP2_200i_AX_2x2_WinT.Services]
 Include              = netvwifibus.inf
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
 AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
@@ -2373,7 +2373,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
 
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinA.Services]
@@ -2400,7 +2400,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
 
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinA.Services]
@@ -2427,7 +2427,7 @@ NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinA.HW]
 Include = pci.inf
-Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciEnableAllBridgeInterrupts.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_magnetar.reg_14
 
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinA.Services]
