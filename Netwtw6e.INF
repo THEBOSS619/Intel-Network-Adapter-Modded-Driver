@@ -3180,6 +3180,24 @@ HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "0",        0, %MIMO_AUTO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "1",        0, %NO_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "2",        0, %RTS_BEFORE_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "3",        0, %NO_RTS_BEFORE_MIMO_STR%
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   ParamDesc,   0, GSO Max Offload Size
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Type,        2, "enum"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Default,     2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Optional,    2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "4096",         0, "1. 4KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "8192",        0, "2. 8KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "16384",        0, "3. 16KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "32768",        0, "4. 32KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "65536",       0, "5. 64KB
+HKR, Ndi\Params\*MaxDpcTime,              ParamDesc,  0, DPC Driver Timeout
+HKR, Ndi\Params\*MaxDpcTime,              Type,       2, "enum"
+HKR, Ndi\Params\*MaxDpcTime,              Default,    2, "20"
+HKR, Ndi\Params\*MaxDpcTime,              Optional,   2, "20"
+HKR, Ndi\Params\*MaxDpcTime\enum,         "20",        0, Default Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "10",        0, Short Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "30",        0, Medium Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "40",        0, Long Timeout
+
 
 [Reg_NDI_2x2_14]
 HKR, Ndi\Params\*PacketCoalescing,              ParamDesc,  0, %PACKET_COALESCING%
