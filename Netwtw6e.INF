@@ -49,7 +49,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40708086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_60748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00708086 ; AX
-%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
+%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_200i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00788086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_007C8086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_20748086 ; AX
@@ -323,7 +323,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40708086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_60748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00708086 ; AX
-%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
+%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_200i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00788086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_007C8086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_20748086 ; AX
@@ -1415,6 +1415,29 @@ HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "0",        0, %MIMO_AUTO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "1",        0, %NO_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "2",        0, %RTS_BEFORE_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "3",        0, %NO_RTS_BEFORE_MIMO_STR%
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   ParamDesc,   0, GSO Max Offload Size
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Type,        2, "enum"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Default,     2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Optional,    2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "4096",         0, "1. 4KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "8192",        0, "2. 8KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "16384",        0, "3. 16KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "32768",        0, "4. 32KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "65536",       0, "5. 64KB
+HKR, Ndi\Params\*MaxDpcTime,              ParamDesc,  0, DPC Driver Timeout
+HKR, Ndi\Params\*MaxDpcTime,              Type,       2, "enum"
+HKR, Ndi\Params\*MaxDpcTime,              Default,    2, "20"
+HKR, Ndi\Params\*MaxDpcTime,              Optional,   2, "20"
+HKR, Ndi\Params\*MaxDpcTime\enum,         "20",        0, Default Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "10",        0, Short Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "30",        0, Medium Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "40",        0, Long Timeout
+HKR, Ndi\Params\BgScanGlobalBlocking,           ParamDesc,  0, %BGSCAN_BLOCKING%
+HKR, Ndi\Params\BgScanGlobalBlocking,           Type,       0, "enum"
+HKR, Ndi\Params\BgScanGlobalBlocking,           Default,    0, "0"
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "0",        0, %BGSCAN_BLOCKING_NEVER%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "1",        0, %BGSCAN_BLOCKING_ON_GOOD_RSSI%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "2",        0, %BGSCAN_BLOCKING_ALWAYS%
 
 [Reg_NDI_2x2_16]
 HKR, Ndi\Params\*PacketCoalescing,              ParamDesc,  0, %PACKET_COALESCING%
@@ -2727,6 +2750,29 @@ HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "0",        0, %MIMO_AUTO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "1",        0, %NO_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "2",        0, %RTS_BEFORE_MIMO_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode\enum,         "3",        0, %NO_RTS_BEFORE_MIMO_STR%
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   ParamDesc,   0, GSO Max Offload Size
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Type,        2, "enum"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Default,     2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize,                   Optional,    2, "4096"
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "4096",         0, "1. 4KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "8192",        0, "2. 8KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "16384",        0, "3. 16KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "32768",        0, "4. 32KB
+HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "65536",       0, "5. 64KB
+HKR, Ndi\Params\*MaxDpcTime,              ParamDesc,  0, DPC Driver Timeout
+HKR, Ndi\Params\*MaxDpcTime,              Type,       2, "enum"
+HKR, Ndi\Params\*MaxDpcTime,              Default,    2, "20"
+HKR, Ndi\Params\*MaxDpcTime,              Optional,   2, "20"
+HKR, Ndi\Params\*MaxDpcTime\enum,         "20",        0, Default Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "10",        0, Short Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "30",        0, Medium Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "40",        0, Long Timeout
+HKR, Ndi\Params\BgScanGlobalBlocking,           ParamDesc,  0, %BGSCAN_BLOCKING%
+HKR, Ndi\Params\BgScanGlobalBlocking,           Type,       0, "enum"
+HKR, Ndi\Params\BgScanGlobalBlocking,           Default,    0, "0"
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "0",        0, %BGSCAN_BLOCKING_NEVER%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "1",        0, %BGSCAN_BLOCKING_ON_GOOD_RSSI%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "2",        0, %BGSCAN_BLOCKING_ALWAYS%
 
 [Reg_NDI_2x2_10]
 HKR, Ndi\Params\*PacketCoalescing,              ParamDesc,  0, %PACKET_COALESCING%
@@ -3197,6 +3243,12 @@ HKR, Ndi\Params\*MaxDpcTime\enum,         "20",        0, Default Timeout
 HKR, Ndi\Params\*MaxDpcTime\enum,         "10",        0, Short Timeout
 HKR, Ndi\Params\*MaxDpcTime\enum,         "30",        0, Medium Timeout
 HKR, Ndi\Params\*MaxDpcTime\enum,         "40",        0, Long Timeout
+HKR, Ndi\Params\BgScanGlobalBlocking,           ParamDesc,  0, %BGSCAN_BLOCKING%
+HKR, Ndi\Params\BgScanGlobalBlocking,           Type,       0, "enum"
+HKR, Ndi\Params\BgScanGlobalBlocking,           Default,    0, "0"
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "0",        0, %BGSCAN_BLOCKING_NEVER%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "1",        0, %BGSCAN_BLOCKING_ON_GOOD_RSSI%
+HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "2",        0, %BGSCAN_BLOCKING_ALWAYS%
 
 
 [Reg_NDI_2x2_14]
@@ -3500,6 +3552,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -3597,6 +3654,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -3694,6 +3756,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -3791,6 +3858,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -3888,6 +3960,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -3985,6 +4062,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4082,6 +4164,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4179,6 +4266,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4276,6 +4368,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4373,6 +4470,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4470,6 +4572,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4567,6 +4674,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4664,6 +4776,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4761,6 +4878,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4858,6 +4980,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -4955,6 +5082,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5052,6 +5184,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5149,6 +5286,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5246,6 +5388,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5343,6 +5490,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5440,6 +5592,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5537,6 +5694,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5634,6 +5796,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5731,6 +5898,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5828,6 +6000,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -5925,6 +6102,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
@@ -6022,6 +6204,11 @@ MIMO_AUTO_STR                = "Auto SMPS"
 NO_MIMO_STR                  = "Static SMPS"
 RTS_BEFORE_MIMO_STR          = "Dynamic SMPS"
 NO_RTS_BEFORE_MIMO_STR       = "No SMPS"
+BGSCAN_BLOCKING              = "Global BG Scan blocking"
+BGSCAN_BLOCKING_NEVER        = "Never"
+BGSCAN_BLOCKING_ON_GOOD_RSSI = "On Good RSSI"
+BGSCAN_BLOCKING_ALWAYS       = "Always"
+
 DOUBLECONNECTTECHNOLOGY_STR  = "Double Connect Technology"
 SOURCEDISK1                  = "Intel(R) Wireless Install Disk"
 UHB_BAND_SUPPORTED_STR       = "Ultra High Band (6GHz)"
