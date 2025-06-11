@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 05/03/2025,23.140.0.3 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 05/29/2025,23.140.2.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -49,7 +49,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40708086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_60748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00708086 ; AX
-%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_200i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
+%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00788086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_007C8086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_20748086 ; AX
