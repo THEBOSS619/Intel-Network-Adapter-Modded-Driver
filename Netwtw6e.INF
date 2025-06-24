@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 05/29/2025,23.140.2.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 06/13/2025,23.150.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -323,7 +323,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_40708086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_54F0&SUBSYS_60748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00708086 ; AX
-%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_200i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
+%NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00748086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_00788086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_007C8086 ; AX
 %NIC_201_2x2_AX%      = Install_RIV_QSR_HrP2_201i_AX_2x2_WinT , PCI\VEN_8086&DEV_7A70&SUBSYS_20748086 ; AX
@@ -556,7 +556,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -587,7 +587,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -618,7 +618,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -649,7 +649,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -680,7 +680,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -711,7 +711,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -742,7 +742,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -773,7 +773,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -804,7 +804,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -835,7 +835,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
@@ -861,7 +861,7 @@ AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -888,7 +888,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -915,7 +915,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -942,7 +942,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -972,7 +972,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -999,7 +999,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -1026,7 +1026,7 @@ KmdfService          = Netwaw16,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
@@ -1445,6 +1445,11 @@ HKR, Ndi\Params\*PacketCoalescing,              type,       0, "enum"
 HKR, Ndi\Params\*PacketCoalescing,              default,    0, "1"
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable,              ParamDesc,  0, %TCP_COALESCING%
+HKR, Ndi\Params\*TCPCoalescingEnable,              type,       0, "enum"
+HKR, Ndi\Params\*TCPCoalescingEnable,              default,    0, "1"
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
 
 [Reg_NDI_INT_WDI_16]
 HKR, Ndi\Interfaces,                            UpperRange, 0, "ndis5,wifipro,intel_psm"
@@ -1686,7 +1691,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1717,7 +1722,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675w_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675w_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1748,7 +1753,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1779,7 +1784,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1810,7 +1815,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1841,7 +1846,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1872,7 +1877,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1903,7 +1908,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1934,7 +1939,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1965,7 +1970,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1996,7 +2001,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2027,7 +2032,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2058,7 +2063,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2089,7 +2094,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2120,7 +2125,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2146,7 +2151,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G,RegSec_Riv_14
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G,RegSec_Riv_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2173,7 +2178,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2200,7 +2205,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G,Reg_NDI_WIFI_SENSING_14
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G,Reg_NDI_WIFI_SENSING_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2233,7 +2238,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2261,7 +2266,7 @@ AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,RegSec_Riv_14,Reg_NDI_HRP2_14,Reg_NIC_1650i_2x2_AX
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,RegSec_Riv_14,Reg_NDI_HRP2_14,Reg_NIC_1650i_2x2_AX
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT_non_6e,CopyFiles_IHV_Router_14_WinT_non_6e
@@ -2289,7 +2294,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,RegSec_Riv_10,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NDI_CCP_10
+AddReg               = Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,RegSec_Riv_10,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NDI_CCP_10
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2320,7 +2325,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2354,7 +2359,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_Common_10,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2380,7 +2385,7 @@ AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
 
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2407,7 +2412,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2434,7 +2439,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_Common_14,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg                    = Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2780,6 +2785,11 @@ HKR, Ndi\Params\*PacketCoalescing,              type,       0, "enum"
 HKR, Ndi\Params\*PacketCoalescing,              default,    0, "1"
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable,              ParamDesc,  0, %TCP_COALESCING%
+HKR, Ndi\Params\*TCPCoalescingEnable,              type,       0, "enum"
+HKR, Ndi\Params\*TCPCoalescingEnable,              default,    0, "0"
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
 
 [Reg_NDI_INT_WDI_10]
 HKR, Ndi\Interfaces,                            UpperRange, 0, "ndis5,wifipro,intel_psm"
@@ -3011,6 +3021,80 @@ HKR,,*RscIPv6,0x0,"1"
 HKR,,*UsoIPv4,0x0,"1"
 HKR,,*UsoIPv6,0x0,"1"
 HKR,"WDF","WdfDirectedPowerTransitionEnable",0x10001,0x1
+
+[OffloadChecksum]
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          ParamDesc,      0,  %IPChksumOffv4%
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          Type,           0,  "enum"
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          Default,        0,  "0"
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "0",            0,  %Disabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "1",            0,  %TxEnabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "2",            0,  %RxEnabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "3",            0,  %RxTxEnabled%
+HKR,,*IPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         ParamDesc,      0,  %TCPChksumOffv4%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         Type,           0,  "enum"
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         Default,        0,  "0"
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*TCPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         ParamDesc,      0,  %UDPChksumOffv4%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         Type,           0,  "enum"
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         Default,        0,  "0"
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*UDPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         ParamDesc,      0,  %TCPChksumOffv6%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         Type,           0,  "enum"
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         Default,        0,  "0"
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*TCPChecksumOffloadIPv6,0,"3"
+
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         ParamDesc,      0,  %UDPChksumOffv6%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         Type,           0,  "enum"
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         Default,        0,  "0"
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*UDPChecksumOffloadIPv6,0,"3"
+
+HKR,Ndi\params\*LsoV2IPv4,                      ParamDesc,      0,  %LSOv2v4%
+HKR,Ndi\params\*LsoV2IPv4,                      Type,           0,  "enum"
+HKR,Ndi\params\*LsoV2IPv4,                      Default,        0,  "0"
+HKR,Ndi\params\*LsoV2IPv4\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*LsoV2IPv4\enum,                 "1",            0,  %Enabled%
+HKR,,*LsoV2IPv4,0,"1"
+
+HKR,Ndi\params\*LsoV2IPv6,                      ParamDesc,      0,  %LSOv2v6%
+HKR,Ndi\params\*LsoV2IPv6,                      Type,           0,  "enum"
+HKR,Ndi\params\*LsoV2IPv6,                      Default,        0,  "0"
+HKR,Ndi\params\*LsoV2IPv6\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*LsoV2IPv6\enum,                 "1",            0,  %Enabled%
+HKR,,*LsoV2IPv6,0,"1"
+
+HKR,Ndi\params\*UsoIPv4,                        ParamDesc,      0,  %USOIPv4%
+HKR,Ndi\params\*UsoIPv4,                        Type,           0,  "enum"
+HKR,Ndi\params\*UsoIPv4,                        Default,        0,  "0"
+HKR,Ndi\params\*UsoIPv4\enum,                   "0",            0,  %Disabled%
+HKR,Ndi\params\*UsoIPv4\enum,                   "1",            0,  %Enabled%
+HKR,,*UsoIPv4,0,"1"
+
+HKR,Ndi\params\*UsoIPv6,                        ParamDesc,      0,  %USOIPv6%
+HKR,Ndi\params\*UsoIPv6,                        Type,           0,  "enum"
+HKR,Ndi\params\*UsoIPv6,                        Default,        0,  "0"
+HKR,Ndi\params\*UsoIPv6\enum,                   "0",            0,  %Disabled%
+HKR,Ndi\params\*UsoIPv6\enum,                   "1",            0,  %Enabled%
+HKR,,*UsoIPv6,0,"1"
 
 [Reg_NDI_TYP_14]
 HKR,,CLSGUID,0,"{860fb279-be2f-4e13-8f3e-96cd5174532c}"
@@ -3257,6 +3341,11 @@ HKR, Ndi\Params\*PacketCoalescing,              type,       0, "enum"
 HKR, Ndi\Params\*PacketCoalescing,              default,    0, "1"
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*PacketCoalescing\Enum,         "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable,              ParamDesc,  0, %TCP_COALESCING%
+HKR, Ndi\Params\*TCPCoalescingEnable,              type,       0, "enum"
+HKR, Ndi\Params\*TCPCoalescingEnable,              default,    0, "1"
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
 
 [Reg_NDI_INT_WDI_14]
 HKR, Ndi\Interfaces,                            UpperRange, 0, "ndis5,wifipro,intel_psm"
@@ -3545,7 +3634,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -3647,7 +3753,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -3749,7 +3872,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -3851,7 +3991,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -3953,7 +4110,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4055,7 +4229,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4157,7 +4348,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4259,7 +4467,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4361,7 +4586,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4463,7 +4705,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4565,7 +4824,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4667,7 +4943,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4769,7 +5062,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4871,7 +5181,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -4973,7 +5300,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5075,7 +5419,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5177,7 +5538,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5279,7 +5657,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5381,7 +5776,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5483,7 +5895,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5585,7 +6014,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5687,7 +6133,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5789,7 +6252,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5891,7 +6371,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -5993,7 +6490,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -6095,7 +6609,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
@@ -6197,7 +6728,24 @@ PM_ARP_OFFLOAD               = "ARP offload for WoWLAN"
 PM_NS_OFFLOAD                = "NS offload for WoWLAN"
 DEVICE_SLEEP_ON_DISCONNECT   = "Sleep on WoWLAN Disconnect"
 PACKET_COALESCING            = "Packet Coalescing"
+TCP_COALESCING               = "TCP Coalescing"
+
 U_APSD_SUPPORT               = "U-APSD support"
+
+IPChksumOffv4            = "IPv4 Checksum Offload"
+TCPChksumOffv4           = "TCP Checksum Offload (IPv4)"
+UDPChksumOffv4           = "UDP Checksum Offload (IPv4)"
+TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
+UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
+Enabled                  = "Enabled"
+Disabled                 = "Disabled"
+TxEnabled                = "Tx Enabled"
+RxEnabled                = "Rx Enabled"
+RxTxEnabled              = "Rx & Tx Enabled"
+LSOv2v4                  = "Large Send Offload v2 (IPv4)"
+LSOv2v6                  = "Large Send Offload v2 (IPv6)"
+USOIPv4                  = "UDP Segmentation Offload (IPv4)"
+USOIPv6                  = "UDP Segmentation Offload (IPV6)"
 THROUGHPUTBOOSTER_STR        = "Throughput Booster"
 MIMO_POWER_SAVE_MODE_STR     = "MIMO Power Save Mode"
 MIMO_AUTO_STR                = "Auto SMPS"
