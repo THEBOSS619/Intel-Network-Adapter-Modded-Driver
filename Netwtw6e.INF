@@ -3,7 +3,7 @@
 ; Intel Wireless WiFi Link Adapters
 ; Installation Script for Solar 6E
 ;
-; Copyright (C) 1997-2024 Intel Corporation. All rights reserved.
+; Copyright (C) 1997-2025 Intel Corporation. All rights reserved.
 ;
 ; The information and source code contained herein is the exclusive
 ; property of Intel Corporation and may not be disclosed, examined
@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 06/13/2025,23.150.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 07/22/2025,23.160.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -556,10 +556,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -578,7 +578,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -587,10 +587,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -609,7 +609,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -618,10 +618,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -640,7 +640,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -649,10 +649,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -671,7 +671,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
@@ -680,10 +680,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -702,7 +702,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -711,10 +711,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -733,7 +733,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
@@ -742,10 +742,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -764,7 +764,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT]
 Include              = netvwifibus.inf
@@ -773,10 +773,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -795,7 +795,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -804,10 +804,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -826,7 +826,7 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinT]
 Include              = netvwifibus.inf
@@ -835,10 +835,10 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg               = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
-CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
+CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
@@ -857,14 +857,14 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 
 Needs                = VWiFiBus.Services
-AddService           = Netwtw16, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
+AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -881,17 +881,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -908,17 +908,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -935,17 +935,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -962,20 +962,20 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -992,17 +992,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -1019,17 +1019,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_16,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
-CopyFiles                 = CopyFiles_Driver_16_WinA,CopyFiles_IHV_Router_16_WinA
+CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
@@ -1046,17 +1046,17 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 AddReg               = MSI_NDIS_blazar.reg_16
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA.Services]
-AddService           = Netwaw16, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
+AddService           = Netwaw18, 2,NIC_Service_16_WinA,Common_EventLog_16_WinA
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA.Wdf]
-KmdfService          = Netwaw16,Wdf_16
+KmdfService          = Netwaw18,Wdf_16
 
 [NIC_Service_16_WinT]
 DisplayName          = "___" %NIC_Service_DispName_WINT_64%
 ServiceType          = 1 ;%SERVICE_KERNEL_DRIVER%
 StartType            = 3 ;%SERVICE_DEMAND_START%
 ErrorControl         = 1 ;%SERVICE_ERROR_NORMAL%
-ServiceBinary        = %13%\Netwtw16.sys
+ServiceBinary        = %13%\Netwtw18.sys
 LoadOrderGroup       = NDIS
 
 [NIC_Service_16_WinA]
@@ -1064,7 +1064,7 @@ DisplayName          = "___" %NIC_Service_DispName_WINT_64%
 ServiceType          = 1 ;%SERVICE_KERNEL_DRIVER%
 StartType            = 3 ;%SERVICE_DEMAND_START%
 ErrorControl         = 1 ;%SERVICE_ERROR_NORMAL%
-ServiceBinary        = %13%\Netwaw16.sys
+ServiceBinary        = %13%\Netwaw18.sys
 LoadOrderGroup       = NDIS
 
 [NIC_Service_14_WinT_non_6e]
@@ -1079,10 +1079,10 @@ LoadOrderGroup       = NDIS
 1                    = %SOURCEDISK1%,,
 
 [SourceDisksFiles]
-IntelIHVRouter16.dll = 1,,
-Netwaw16.sys         = 1,,
-Netwtw16.sys         = 1,,
-netwfw16.dat         = 1,,
+IntelIHVRouter18.dll = 1,,
+Netwaw18.sys         = 1,,
+Netwtw18.sys         = 1,,
+netwfw18.dat         = 1,,
 IntelIHVRouter14.dll = 1,,
 Netwaw14.sys         = 1,,
 Netwtw14.sys         = 1,,
@@ -1096,10 +1096,10 @@ DefaultDestDir               = 13; Driver Store
 CopyFiles_Driver_16          = 13; Driver Store
 CopyFiles_xVT_16             = 13; Driver Store
 CopyFiles_IHV_Router_16      = 13; Driver Store
-CopyFiles_Driver_16_WinT     = 13; Driver Store
-CopyFiles_IHV_Router_16_WinT = 13; Driver Store
-CopyFiles_Driver_16_WinA     = 13; Driver Store
-CopyFiles_IHV_Router_16_WinA = 13; Driver Store
+CopyFiles_Driver_18_WinT     = 13; Driver Store
+CopyFiles_IHV_Router_18_WinT = 13; Driver Store
+CopyFiles_Driver_18_WinA     = 13; Driver Store
+CopyFiles_IHV_Router_18_WinA = 13; Driver Store
 CopyFiles_Driver_14          = 13; Driver Store
 CopyFiles_xVT_14             = 13; Driver Store
 CopyFiles_xVT_OC_14          = 13; Driver Store
@@ -1125,19 +1125,19 @@ AddReg               = Reg_CommonAddEventLog_14_WinT_non_6e
 HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%SystemRoot%%\System32\Drivers\Netwtw14.sys"
 HKR,, TypesSupported,   0x00010001, 7
 
-[CopyFiles_Driver_16_WinT]
-Netwtw16.sys,,,2
-netwfw16.dat,,,2
+[CopyFiles_Driver_18_WinT]
+Netwtw18.sys,,,2
+netwfw18.dat,,,2
 
-[CopyFiles_Driver_16_WinA]
-Netwaw16.sys,,,2
-netwfw16.dat,,,2
+[CopyFiles_Driver_18_WinA]
+Netwaw18.sys,,,2
+netwfw18.dat,,,2
 
-[CopyFiles_IHV_Router_16_WinT]
-IntelIHVRouter16.dll,,,2
+[CopyFiles_IHV_Router_18_WinT]
+IntelIHVRouter18.dll,,,2
 
-[CopyFiles_IHV_Router_16_WinA]
-IntelIHVRouter16.dll,,,2
+[CopyFiles_IHV_Router_18_WinA]
+IntelIHVRouter18.dll,,,2
 
 [Common_EventLog_16_WinT]
 AddReg               = Reg_CommonAddEventLog_16_WinT
@@ -1146,11 +1146,11 @@ AddReg               = Reg_CommonAddEventLog_16_WinT
 AddReg               = Reg_CommonAddEventLog_16_WinA
 
 [Reg_CommonAddEventLog_16_WinT]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwtw16.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwtw18.sys"
 HKR,, TypesSupported,   0x00010001, 7
 
 [Reg_CommonAddEventLog_16_WinA]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwaw16.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwaw18.sys"
 HKR,, TypesSupported,   0x00010001, 7
 
 [DelReg_Common_16]
@@ -1244,8 +1244,8 @@ HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 
 [RegSec_Riv_16]
 HKR,,QosClassMap,0x00000000,"00000000211111112222222233333333544444445555556566666666777777773012"
 
-[Reg_IHV_Router_16]
-HKR,Ndi\IHVExtensions, ExtensibilityDLL, 0, "%13%\IntelIHVRouter16.dll"
+[Reg_IHV_Router_18]
+HKR,Ndi\IHVExtensions, ExtensibilityDLL, 0, "%13%\IntelIHVRouter18.dll"
 
 [Wdf_16]
 KmdfLibraryVersion   = 1.29
@@ -1407,6 +1407,18 @@ HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "1",        0, %ENABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       type,       0, "enum"
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       default,    0, "0"
+HKR, Ndi\Params\*RscIPv4,                       ParamDesc,  0, "RSCv4"
+HKR, Ndi\Params\*RscIPv4\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv4\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv4,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv4,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv4,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv6,                       ParamDesc,  0, "RSCv6"
+HKR, Ndi\Params\*RscIPv6\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv6\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv6,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv6,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv6,                       Optional,   0, "0"
 HKR, Ndi\Params\MIMOPowerSaveMode,              ParamDesc,  0, %MIMO_POWER_SAVE_MODE_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode,              Type,       2, "enum"
 HKR, Ndi\Params\MIMOPowerSaveMode,              Default,    2, "0"
@@ -1460,12 +1472,12 @@ HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
 [Reg_NDI_INT_WDI_16]
 HKR, Ndi\Interfaces,                            UpperRange, 0, "ndis5,wifipro,intel_psm"
 HKR, Ndi\Interfaces,                            LowerRange, 0, "ethernet,wlan,vwifi"
-HKR, Ndi,                                       Service,    0, "Netwtw16."
+HKR, Ndi,                                       Service,    0, "Netwtw18."
 
 [Reg_NDI_INT_NETA_16]
 HKR, Ndi\Interfaces,                            UpperRange, 0, "ndis5,wifipro,intel_psm"
 HKR, Ndi\Interfaces,                            LowerRange, 0, "ethernet,wlan"
-HKR, Ndi,                                       Service,    0, "Netwtw16."
+HKR, Ndi,                                       Service,    0, "Netwtw18."
 
 [Reg_NDI_WIFI_SENSING_16]
 HKR, Ndi\Params\HumanProximityDetection,        ParamDesc,  0, %HUMAN_PRESENCE_DETECTION_STR%
@@ -2753,6 +2765,18 @@ HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "1",        0, %ENABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       type,       0, "enum"
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       default,    0, "0"
+HKR, Ndi\Params\*RscIPv4,                       ParamDesc,  0, "RSCv4"
+HKR, Ndi\Params\*RscIPv4\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv4\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv4,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv4,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv4,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv6,                       ParamDesc,  0, "RSCv6"
+HKR, Ndi\Params\*RscIPv6\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv6\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv6,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv6,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv6,                       Optional,   0, "0"
 HKR, Ndi\Params\MIMOPowerSaveMode,              ParamDesc,  0, %MIMO_POWER_SAVE_MODE_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode,              Type,       2, "enum"
 HKR, Ndi\Params\MIMOPowerSaveMode,              Default,    2, "0"
@@ -3322,6 +3346,18 @@ HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect\Enum,  "1",        0, %ENABLED_STR%
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       type,       0, "enum"
 HKR, Ndi\Params\*DeviceSleepOnDisconnect,       default,    0, "0"
+HKR, Ndi\Params\*RscIPv4,                       ParamDesc,  0, "RSCv4"
+HKR, Ndi\Params\*RscIPv4\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv4\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv4,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv4,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv4,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv6,                       ParamDesc,  0, "RSCv6"
+HKR, Ndi\Params\*RscIPv6\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv6\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv6,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv6,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv6,                       Optional,   0, "0"
 HKR, Ndi\Params\MIMOPowerSaveMode,              ParamDesc,  0, %MIMO_POWER_SAVE_MODE_STR%
 HKR, Ndi\Params\MIMOPowerSaveMode,              Type,       2, "enum"
 HKR, Ndi\Params\MIMOPowerSaveMode,              Default,    2, "0"
