@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 07/22/2025,23.160.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 08/07/2025,23.160.1.2 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -861,7 +861,7 @@ AddService           = Netwtw18, 2,NIC_Service_16_WinT,Common_EventLog_16_WinT
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16_Fix,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1243,6 +1243,9 @@ HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 
 
 [RegSec_Riv_16]
 HKR,,QosClassMap,0x00000000,"00000000211111112222222233333333544444445555556566666666777777773012"
+
+[RegSec_Riv_16_Fix]
+HKR,,QosClassMap,0x00000000,"0"
 
 [Reg_IHV_Router_18]
 HKR,Ndi\IHVExtensions, ExtensibilityDLL, 0, "%13%\IntelIHVRouter18.dll"
