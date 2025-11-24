@@ -168,7 +168,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1750i_2x2_BE%    = Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_17721A56 ; BE
 %NIC_201_2x2_BE%      = Install_GEN_BLZ_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_40E08086 ; BE
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_A840&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_A840&SUBSYS_16711A56 ; AX_6G
@@ -346,7 +346,7 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1675i_2x2_AX_6G% = Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_16721A56 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_7740&SUBSYS_40908086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00908086 ; AX_6G
-%NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00948086 ; AX_6G
+%NIC_211_2x2_AX_6G%   = Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_A840&SUBSYS_00948086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_00988086 ; AX_6G
 %NIC_211_2x2_AX_6G%   = Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_A840&SUBSYS_009C8086 ; AX_6G
 %NIC_1675s_2x2_AX_6G% = Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_A840&SUBSYS_16711A56 ; AX_6G
@@ -1257,7 +1257,7 @@ AddService           = Netwtw18, 2,NIC_Service_18_WinT,Common_EventLog_18_WinT
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16_Fix,Reg_NDI_CDB_14
+AddReg                    = Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1793,7 +1793,7 @@ HKR, "Interrupt Management", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", 0x00000010
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MSISupported, 0x10001, 1
 HKR, "Interrupt Management\MessageSignaledInterruptProperties", MessageNumberLimit, 0x10001, 3
-HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 3
+HKR, "Interrupt Management\Affinity Policy", DevicePolicy, 0x00010001, 0
 HKR, "Interrupt Management\Affinity Policy", DevicePriority, 0x00010001, 3
 HKR, "Interrupt Management\Affinity Policy", AssignmentSetOverride, 0x00000003, 0
 
