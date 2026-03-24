@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 02/12/2026,24.20.2.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 03/04/2026,24.30.1.1 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -1717,11 +1717,11 @@ AddReg               = Reg_CommonAddEventLog_16_WinT
 AddReg               = Reg_CommonAddEventLog_16_WinA
 
 [Reg_CommonAddEventLog_16_WinT]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwtw18.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%13%\Netwtw18.sys"
 HKR,, TypesSupported,   0x00010001, 7
 
 [Reg_CommonAddEventLog_16_WinA]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwaw18.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%13%\Netwaw18.sys"
 HKR,, TypesSupported,   0x00010001, 7
 
 [DelReg_Common_16]
@@ -2237,6 +2237,10 @@ HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{2B5E
 HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{2B5E730B-9A6C-492A-B8DB-0E3B1B0EC064}, EnableLevel, 0x00010001, 0x3
 HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{2B5E730B-9A6C-492A-B8DB-0E3B1B0EC064}, EnableFlags, 0x00010001, 0xffff
 HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{2B5E730B-9A6C-492A-B8DB-0E3B1B0EC064}, Status, 0x00010001, 0x0
+HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD}, Enabled, 0x00010001, 0x1
+HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD}, EnableLevel, 0x00010001, 0x3
+HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD}, EnableFlags, 0x00010001, 0xffff
+HKLM, SYSTEM\CurrentControlSet\Control\WMI\AutoLogger\WifiDriverIHVSession\{24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD}, Status, 0x00010001, 0x0
 
 [Reg_NIC_200_2x2_BE]
 HKR,,AdapterModel,0,%NIC_200_2x2_BE%
