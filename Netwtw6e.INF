@@ -3,7 +3,7 @@
 ; Intel Wireless WiFi Link Adapters
 ; Installation Script for Solar 6E
 ;
-; Copyright (C) 1997-2025 Intel Corporation. All rights reserved.
+; Copyright (C) 1997-2026 Intel Corporation. All rights reserved.
 ;
 ; The information and source code contained herein is the exclusive
 ; property of Intel Corporation and may not be disclosed, examined
@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 04/14/2026,24.40.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 05/21/2026,24.50.0.4 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
