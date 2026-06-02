@@ -3187,11 +3187,11 @@ HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%Syst
 HKR,, TypesSupported,   0x00010001, 1
 
 [Reg_CommonAddEventLog_14_WinT]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwtw14.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%13%\Netwtw14.sys"
 HKR,, TypesSupported,   0x00010001, 1
 
 [Reg_CommonAddEventLog_14_WinA]
-HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%%13%%\Netwaw14.sys"
+HKR,, EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll;%13%\Netwaw14.sys"
 HKR,, TypesSupported,   0x00010001, 1
 
 [DelReg_Common_10]
