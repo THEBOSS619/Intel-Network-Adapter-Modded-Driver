@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 06/12/2026,24.60.0.3 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 07/30/2026,24.70.0.3 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -698,7 +698,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -729,7 +729,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -760,7 +760,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -791,7 +791,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -822,7 +822,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -853,7 +853,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -884,7 +884,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -915,7 +915,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_14,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_AX_16,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_GFP2_16,Reg_NIC_1675i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -1031,7 +1031,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -1062,7 +1062,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_16
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_WDI_16,Reg_IHV_Router_18,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_AX,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
@@ -1305,7 +1305,7 @@ AddService           = Netwtw18, 2,NIC_Service_18_WinT,Common_EventLog_18_WinT
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_GAP_16,Reg_NIC_200_2x2_BE,RegSec_Riv_16,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1332,7 +1332,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_MTP2_16,Reg_NIC_202_2x2_BE,RegSec_Riv_16
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1359,7 +1359,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775w_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1386,7 +1386,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_GAP_16,Reg_NIC_1775x_2x2_BE,Reg_NDI_CDB_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1416,7 +1416,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_201_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1443,7 +1443,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750s_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -1470,7 +1470,7 @@ KmdfService          = Netwaw18,Wdf_16
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinA]
 DelReg                    = DelReg_Common_16
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_16,OffloadChecksum,NdisPoll,Reg_Common_WPP_16,Reg_NDI_16,Reg_NDI_INT_NETA_16,Reg_IHV_Router_18,Reg_NETA_Specific_16,Reg_2x2_16,Reg_NDI_2x2_16,Reg_NDI_BE_16_Default_BE,Reg_NDI_6G_16,Reg_AX_6G_16,Reg_6E_16,RegSec_Riv_16,Reg_NDI_WIFI_SENSING_16,Reg_NDI_FMP2_16,Reg_NIC_1750i_2x2_BE
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
@@ -2355,7 +2355,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_TYP_14,Reg_NIC_210_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2386,7 +2386,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675w_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675w_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2417,7 +2417,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_TYP_14,Reg_NIC_1675x_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2448,7 +2448,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2479,7 +2479,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2510,7 +2510,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2541,7 +2541,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2572,7 +2572,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2603,7 +2603,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2634,7 +2634,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_211_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2665,7 +2665,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2696,7 +2696,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2727,7 +2727,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,RegSec_Riv_14,Reg_NDI_WIFI_SENSING_14,Reg_NDI_GFP2_14,Reg_NIC_1675i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2758,7 +2758,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2789,7 +2789,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -2815,7 +2815,7 @@ AddService           = Netwtw14, 2,NIC_Service_14_WinT,Common_EventLog_14_WinT
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G,RegSec_Riv_14
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G,RegSec_Riv_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2842,7 +2842,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2869,7 +2869,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G,Reg_NDI_WIFI_SENSING_14
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G,Reg_NDI_WIFI_SENSING_14
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -2902,7 +2902,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,NdisPoll,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_1650i_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2930,7 +2930,7 @@ AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
 Include              = netvwifibus.inf
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,RegSec_Riv_14,Reg_NDI_HRP2_14,Reg_NIC_1650i_2x2_AX
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,RegSec_Riv_14,Reg_NDI_HRP2_14,Reg_NIC_1650i_2x2_AX
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT_non_6e,CopyFiles_IHV_Router_14_WinT_non_6e
@@ -2958,7 +2958,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,RegSec_Riv_10,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NDI_CCP_10
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,NdisPoll,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,RegSec_Riv_10,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NDI_CCP_10
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -2989,7 +2989,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_14
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_WDI_14,Reg_IHV_Router_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_AX_14,Reg_NDI_HRP2_14,Reg_NIC_201_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
@@ -3023,7 +3023,7 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 
 Needs                = VWiFiBus.CopyFiles
 DelReg               = DelReg_Common_10
-AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX,Reg_NDI_CDB_14
+AddReg               = Reg_EnableChLoad4ApSelection,Reg_Common_10,OffloadChecksum,NdisPoll,Reg_Common_WPP_10,Reg_NDI_10,Reg_NDI_INT_WDI_10,Reg_IHV_Router_10,Reg_2x2_10,Reg_NDI_2x2_10,Reg_NDI_AX_10,Reg_AX_10,RegSec_Riv_10,Reg_NDI_HRP2_10,Reg_NIC_200_2x2_AX,Reg_NDI_CDB_14
 Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_10_WinT,CopyFiles_IHV_Router_10_WinT
@@ -3049,7 +3049,7 @@ AddService           = Netwtw10, 2,NIC_Service_10_WinT,Common_EventLog_10_WinT
 
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,Reg_NDI_GFP4_14,Reg_NIC_411_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -3076,7 +3076,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690s_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -3103,7 +3103,7 @@ KmdfService          = Netwaw14,Wdf_14
 
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinA]
 DelReg                    = DelReg_Common_14
-AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
+AddReg                    = Reg_EnableChLoad4ApSelection,Reg_Common_14,OffloadChecksum,NdisPoll,Reg_Common_WPP_14,Reg_NDI_14,Reg_NDI_INT_NETA_14,Reg_IHV_Router_14,Reg_NETA_Specific_14,Reg_2x2_14,Reg_NDI_2x2_14,Reg_NDI_AX_14,Reg_NDI_6G_14,Reg_AX_6G_14,Reg_6E_14,Reg_NDI_CDB_14,RegSec_Riv_14,Reg_NDI_GFP4_14,Reg_NIC_1690i_2x2_AX_6G
 Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
 BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
@@ -3704,6 +3704,15 @@ HKR,,*RscIPv6,0x0,"1"
 HKR,,*UsoIPv4,0x0,"1"
 HKR,,*UsoIPv6,0x0,"1"
 HKR,"WDF","WdfDirectedPowerTransitionEnable",0x10001,0x1
+
+[NdisPoll]
+HKR, Ndi\params\*NdisPoll,       ParamDesc,            0, "%NdisPollMode%"
+HKR, Ndi\params\*NdisPoll,       Type,                 0, "enum"
+HKR, Ndi\params\*NdisPoll,       Default,              0, "1"
+HKR, Ndi\params\*NdisPoll,       Optional,             0, "0"
+HKR, Ndi\params\*NdisPoll\enum,  "0",                  0, %Disabled%
+HKR, Ndi\params\*NdisPoll\enum,  "1",                  0, %Enabled%
+HKR,,*NdisPoll,0,"1"
 
 [OffloadChecksum]
 HKR,Ndi\params\*IPChecksumOffloadIPv4,          ParamDesc,      0,  %IPChksumOffv4%
@@ -4439,6 +4448,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -4580,6 +4590,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -4721,6 +4732,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -4862,6 +4874,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5003,6 +5016,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5144,6 +5158,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5285,6 +5300,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5426,6 +5442,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5567,6 +5584,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5708,6 +5726,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5849,6 +5868,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -5990,6 +6010,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6131,6 +6152,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6272,6 +6294,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6413,6 +6436,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6554,6 +6578,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6695,6 +6720,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6836,6 +6862,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -6977,6 +7004,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7118,6 +7146,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7259,6 +7288,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7400,6 +7430,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7541,6 +7572,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7682,6 +7714,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7823,6 +7856,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -7964,6 +7998,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
@@ -8105,6 +8140,7 @@ TCPChksumOffv6           = "TCP Checksum Offload (IPv6)"
 UDPChksumOffv6           = "UDP Checksum Offload (IPv6)"
 Enabled                  = "Enabled"
 Disabled                 = "Disabled"
+NdisPollMode             = "NDIS Poll Mode"
 TxEnabled                = "Tx Enabled"
 RxEnabled                = "Rx Enabled"
 RxTxEnabled              = "Rx & Tx Enabled"
