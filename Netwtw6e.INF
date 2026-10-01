@@ -4526,6 +4526,43 @@ HKR,Ndi\params\PowerSavingMode,    Default,    0, "0"
 HKR,Ndi\params\PowerSavingMode\enum,   "0",    0, %Disabled%
 HKR,Ndi\params\PowerSavingMode\enum,   "1",    0, %Enabled%
 HKR,,PowerSaveEnable,0,"0"
+
+HKR,Ndi\params\*RSS,                            ParamDesc,      0, %RSS%
+HKR,Ndi\params\*RSS,                            Type,           0, "enum"
+HKR,Ndi\params\*RSS,                            Default,        0, "1"
+HKR,Ndi\params\*RSS\enum,                       "0",            0, %Disabled%
+HKR,Ndi\params\*RSS\enum,                       "1",            0, %Enabled%
+HKR,,*RSSEnabled,0,"1"
+HKR, Ndi\Params\*RscIPv4,                       ParamDesc,  0, "RSCv4"
+HKR, Ndi\Params\*RscIPv4\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv4\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv4,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv4,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv4,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv6,                       ParamDesc,  0, "RSCv6"
+HKR, Ndi\Params\*RscIPv6\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv6\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv6,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv6,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv6,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv4,                       ParamDesc,  0, "RSCv4"
+HKR, Ndi\Params\*RscIPv4\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv4\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv4,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv4,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv4,                       Optional,   0, "0"
+HKR, Ndi\Params\*RscIPv6,                       ParamDesc,  0, "RSCv6"
+HKR, Ndi\Params\*RscIPv6\enum,                  "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*RscIPv6\enum,                  "1",        0, %ENABLED_STR%
+HKR, Ndi\Params\*RscIPv6,                       Type,       0, "enum"
+HKR, Ndi\Params\*RscIPv6,                       Default,    0, "1"
+HKR, Ndi\Params\*RscIPv6,                       Optional,   0, "0"
+HKR,Ndi\params\*UdpRsc,                            ParamDesc,      0, %UdpRsc%
+HKR,Ndi\params\*UdpRsc,                            Type,           0, "enum"
+HKR,Ndi\params\*UdpRsc,                            Default,        0, "1"
+HKR,Ndi\params\*UdpRsc\enum,                       "0",            0, %Disabled%
+HKR,Ndi\params\*UdpRsc\enum,                       "1",            0, %Enabled%
+HKR,,*UdpRsc,0,"1"
 ; English (default)
 
 [Strings]
