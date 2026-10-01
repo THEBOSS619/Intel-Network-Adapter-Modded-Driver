@@ -4519,6 +4519,13 @@ HKR,Ndi\params\*UsoIPv6,                        Default,        0,  "0"
 HKR,Ndi\params\*UsoIPv6\enum,                   "0",            0,  %Disabled%
 HKR,Ndi\params\*UsoIPv6\enum,                   "1",            0,  %Enabled%
 HKR,,*UsoIPv6,0,"1"
+
+KR,Ndi\params\PowerSavingMode,    ParamDesc,  0, %PowerSavingMode%
+HKR,Ndi\params\PowerSavingMode,    Type,       0, "enum"
+HKR,Ndi\params\PowerSavingMode,    Default,    0, "0"
+HKR,Ndi\params\PowerSavingMode\enum,   "0",    0, %Disabled%
+HKR,Ndi\params\PowerSavingMode\enum,   "1",    0, %Enabled%
+HKR,,PowerSaveEnable,0,"0"
 ; English (default)
 
 [Strings]
