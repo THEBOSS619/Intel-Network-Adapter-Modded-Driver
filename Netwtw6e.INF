@@ -4590,6 +4590,23 @@ HKR,Ndi\params\*TCPConnectionOffloadIPv6,                      Default,        0
 HKR,Ndi\params\*TCPConnectionOffloadIPv6\enum,                 "0",            0,  %Disabled%
 HKR,Ndi\params\*TCPConnectionOffloadIPv6\enum,                 "1",            0,  %Enabled%
 HKR,,*TCPConnectionOffloadIPv6,0,"1"
+HKR,Ndi\params\*RSSProfile,         ParamDesc,      0, %RSSProfile%
+HKR,Ndi\params\*RSSProfile,         Type,           0, "enum"
+HKR,Ndi\params\*RSSProfile,         Default,        0, "6"
+HKR,Ndi\params\*RSSProfile\enum,    "1",            0, %ClosestProcessor%
+HKR,Ndi\params\*RSSProfile\enum,    "2",            0, %ClosestProcessorStatic%
+HKR,Ndi\params\*RSSProfile\enum,    "3",            0, %NUMAScaling%
+HKR,Ndi\params\*RSSProfile\enum,    "4",            0, %NUMAScalingStatic%
+HKR,Ndi\params\*RSSProfile\enum,    "5",            0, %ConservativeScaling%
+HKR,Ndi\params\*RSSProfile\enum,    "6",            0, %NdisRssProfileBalanced%
+HKR,,*RSSProfile,0,"6"
+HKR,,*RssBaseProcGroup,0,"0"
+HKR,,*NumaNodeId,0,"65535"
+HKR,,*RssBaseProcNumber,0,"0"
+HKR,,*MaxRssProcessors,0,"16"
+HKR,,*RssMaxProcNumber,0,"64"
+HKR,,*NumRSSQueues,0,"16"
+HKR,,*RSSMaxProcGroup,0,"64"
 ; English (default)
 
 [Strings]
