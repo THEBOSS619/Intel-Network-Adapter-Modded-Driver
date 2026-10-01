@@ -4491,6 +4491,34 @@ HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "1",            0,  %TxEnabled%
 HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "2",            0,  %RxEnabled%
 HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "3",            0,  %RxTxEnabled%
 HKR,,*UDPChecksumOffloadIPv6,0,"3"
+
+HKR,Ndi\params\*LsoV2IPv4,                      ParamDesc,      0,  %LSOv2v4%
+HKR,Ndi\params\*LsoV2IPv4,                      Type,           0,  "enum"
+HKR,Ndi\params\*LsoV2IPv4,                      Default,        0,  "0"
+HKR,Ndi\params\*LsoV2IPv4\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*LsoV2IPv4\enum,                 "1",            0,  %Enabled%
+HKR,,*LsoV2IPv4,0,"1"
+
+HKR,Ndi\params\*LsoV2IPv6,                      ParamDesc,      0,  %LSOv2v6%
+HKR,Ndi\params\*LsoV2IPv6,                      Type,           0,  "enum"
+HKR,Ndi\params\*LsoV2IPv6,                      Default,        0,  "0"
+HKR,Ndi\params\*LsoV2IPv6\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*LsoV2IPv6\enum,                 "1",            0,  %Enabled%
+HKR,,*LsoV2IPv6,0,"1"
+
+HKR,Ndi\params\*UsoIPv4,                        ParamDesc,      0,  %USOIPv4%
+HKR,Ndi\params\*UsoIPv4,                        Type,           0,  "enum"
+HKR,Ndi\params\*UsoIPv4,                        Default,        0,  "0"
+HKR,Ndi\params\*UsoIPv4\enum,                   "0",            0,  %Disabled%
+HKR,Ndi\params\*UsoIPv4\enum,                   "1",            0,  %Enabled%
+HKR,,*UsoIPv4,0,"1"
+
+HKR,Ndi\params\*UsoIPv6,                        ParamDesc,      0,  %USOIPv6%
+HKR,Ndi\params\*UsoIPv6,                        Type,           0,  "enum"
+HKR,Ndi\params\*UsoIPv6,                        Default,        0,  "0"
+HKR,Ndi\params\*UsoIPv6\enum,                   "0",            0,  %Disabled%
+HKR,Ndi\params\*UsoIPv6\enum,                   "1",            0,  %Enabled%
+HKR,,*UsoIPv6,0,"1"
 ; English (default)
 
 [Strings]
