@@ -4570,6 +4570,12 @@ HKR, Ndi\Params\*NumRssQueues\Enum,             "1",            0, %1Queue%
 HKR, Ndi\Params\*NumRssQueues\Enum,             "2",            0, %2Queue%
 HKR, Ndi\Params\*NumRssQueues\Enum,             "4",            0, %4Queue%
 HKR,,*NumRssQueues,0,"4"
+HKR,Ndi\params\*LsoV1IPv4,                      ParamDesc,      0,  %LSOv1v4%
+HKR,Ndi\params\*LsoV1IPv4,                      Type,           0,  "enum"
+HKR,Ndi\params\*LsoV1IPv4,                      Default,        0,  "0"
+HKR,Ndi\params\*LsoV1IPv4\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*LsoV1IPv4\enum,                 "1",            0,  %Enabled%
+HKR,,*LsoV1IPv4,0,"1"
 ; English (default)
 
 [Strings]
