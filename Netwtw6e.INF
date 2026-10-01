@@ -4442,6 +4442,11 @@ HKR, Ndi\Params\BgScanGlobalBlocking,           Default,    0, "0"
 HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "0",        0, %BGSCAN_BLOCKING_NEVER%
 HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "1",        0, %BGSCAN_BLOCKING_ON_GOOD_RSSI%
 HKR, Ndi\Params\BgScanGlobalBlocking\enum,      "2",        0, %BGSCAN_BLOCKING_ALWAYS%
+HKR, Ndi\Params\*TCPCoalescingEnable,              ParamDesc,  0, %TCP_COALESCING%
+HKR, Ndi\Params\*TCPCoalescingEnable,              type,       0, "enum"
+HKR, Ndi\Params\*TCPCoalescingEnable,              default,    0, "0"
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "0",        0, %DISABLED_STR%
+HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
 ; English (default)
 
 [Strings]
