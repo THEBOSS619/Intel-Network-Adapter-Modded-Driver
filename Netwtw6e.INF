@@ -4413,6 +4413,12 @@ HKR,,DriverDesc,0,%NIC_1690i_2x2_AX_6G%
 
 [Expose_Settings]
 HKR,,QosClassMap,0x00000000,"00000000211111112222222233333333544444445555556566666666777777773012"
+HKR, Ndi\Params\DualBssEnable,                 ParamDesc,   0, %DOUBLECONNECTTECHNOLOGY_STR%
+HKR, Ndi\Params\DualBssEnable,                 Type,        2, "enum"
+HKR, Ndi\Params\DualBssEnable,                 Default,     2, "1" ; enabled
+HKR, Ndi\Params\DualBssEnable,                 Optional,    2, "0"
+HKR, Ndi\Params\DualBssEnable\enum,            "0",         0, %DISABLED_STR%
+HKR, Ndi\Params\DualBssEnable\enum,            "1",         0, %ENABLED_STR%
 ; English (default)
 
 [Strings]
