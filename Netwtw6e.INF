@@ -4607,6 +4607,12 @@ HKR,,*MaxRssProcessors,0,"16"
 HKR,,*RssMaxProcNumber,0,"64"
 HKR,,*NumRSSQueues,0,"16"
 HKR,,*RSSMaxProcGroup,0,"64"
+HKR,Ndi\params\*EncapsulatedPacketTaskOffload,                      ParamDesc,      0,  %EncapsulatedPacketTaskOffload%
+HKR,Ndi\params\*EncapsulatedPacketTaskOffload,                      Type,           0,  "enum"
+HKR,Ndi\params\*EncapsulatedPacketTaskOffload,                      Default,        0,  "1"
+HKR,Ndi\params\*EncapsulatedPacketTaskOffload\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*EncapsulatedPacketTaskOffload\enum,                 "1",            0,  %Enabled%
+HKR,,*EncapsulatedPacketTaskOffload,0,"1"
 ; English (default)
 
 [Strings]
