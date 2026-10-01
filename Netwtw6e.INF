@@ -4447,6 +4447,50 @@ HKR, Ndi\Params\*TCPCoalescingEnable,              type,       0, "enum"
 HKR, Ndi\Params\*TCPCoalescingEnable,              default,    0, "0"
 HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "0",        0, %DISABLED_STR%
 HKR, Ndi\Params\*TCPCoalescingEnable\Enum,         "1",        0, %ENABLED_STR%
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          ParamDesc,      0,  %IPChksumOffv4%
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          Type,           0,  "enum"
+HKR,Ndi\params\*IPChecksumOffloadIPv4,          Default,        0,  "0"
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "0",            0,  %Disabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "1",            0,  %TxEnabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "2",            0,  %RxEnabled%
+HKR,Ndi\params\*IPChecksumOffloadIPv4\enum,     "3",            0,  %RxTxEnabled%
+HKR,,*IPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         ParamDesc,      0,  %TCPChksumOffv4%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         Type,           0,  "enum"
+HKR,Ndi\params\*TCPChecksumOffloadIPv4,         Default,        0,  "0"
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv4\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*TCPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         ParamDesc,      0,  %UDPChksumOffv4%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         Type,           0,  "enum"
+HKR,Ndi\params\*UDPChecksumOffloadIPv4,         Default,        0,  "0"
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv4\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*UDPChecksumOffloadIPv4,0,"3"
+
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         ParamDesc,      0,  %TCPChksumOffv6%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         Type,           0,  "enum"
+HKR,Ndi\params\*TCPChecksumOffloadIPv6,         Default,        0,  "0"
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*TCPChecksumOffloadIPv6\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*TCPChecksumOffloadIPv6,0,"3"
+
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         ParamDesc,      0,  %UDPChksumOffv6%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         Type,           0,  "enum"
+HKR,Ndi\params\*UDPChecksumOffloadIPv6,         Default,        0,  "0"
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "0",            0,  %Disabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "1",            0,  %TxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "2",            0,  %RxEnabled%
+HKR,Ndi\params\*UDPChecksumOffloadIPv6\enum,    "3",            0,  %RxTxEnabled%
+HKR,,*UDPChecksumOffloadIPv6,0,"3"
 ; English (default)
 
 [Strings]
