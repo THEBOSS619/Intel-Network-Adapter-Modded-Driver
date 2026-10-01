@@ -4619,7 +4619,11 @@ HKR, Ndi\Params\EnableChLoad4ApSelection,      Default,     2, "1" ; enabled
 HKR, Ndi\Params\EnableChLoad4ApSelection,      Optional,    2, "0"
 HKR, Ndi\Params\EnableChLoad4ApSelection\enum, "0",         0, %DISABLED_STR%
 HKR, Ndi\Params\EnableChLoad4ApSelection\enum, "1",         0, %ENABLED_STR%
-
+HKR, Ndi\Params\HumanProximityDetection,        ParamDesc,  0, %HUMAN_PRESENCE_DETECTION_STR%
+HKR, Ndi\Params\HumanProximityDetection,        type,       0, "enum"
+HKR, Ndi\Params\HumanProximityDetection,        default,    0, "0"
+HKR, Ndi\Params\HumanProximityDetection\Enum,   "0",        0, %AUTO_STR%
+HKR, Ndi\Params\HumanProximityDetection\Enum,   "1",        0, %DISABLED_STR%
 
 ; English (default)
 
