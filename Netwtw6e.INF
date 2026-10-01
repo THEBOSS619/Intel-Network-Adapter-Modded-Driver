@@ -4576,6 +4576,20 @@ HKR,Ndi\params\*LsoV1IPv4,                      Default,        0,  "0"
 HKR,Ndi\params\*LsoV1IPv4\enum,                 "0",            0,  %Disabled%
 HKR,Ndi\params\*LsoV1IPv4\enum,                 "1",            0,  %Enabled%
 HKR,,*LsoV1IPv4,0,"1"
+KR,Ndi\params\*TCPConnectionOffloadIPv4,                      ParamDesc,      0,  %TCPConnectionOffloadIPv4%
+HKR,Ndi\params\*TCPConnectionOffloadIPv4,                      Type,           0,  "enum"
+HKR,Ndi\params\*TCPConnectionOffloadIPv4,                      Default,        0,  "1"
+HKR,Ndi\params\*TCPConnectionOffloadIPv4\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPConnectionOffloadIPv4\enum,                 "1",            0,  %Enabled%
+HKR,,*TCPConnectionOffloadIPv4,0,"1"
+
+
+HKR,Ndi\params\*TCPConnectionOffloadIPv6,                      ParamDesc,      0,  %TCPConnectionOffloadIPv6%
+HKR,Ndi\params\*TCPConnectionOffloadIPv6,                      Type,           0,  "enum"
+HKR,Ndi\params\*TCPConnectionOffloadIPv6,                      Default,        0,  "1"
+HKR,Ndi\params\*TCPConnectionOffloadIPv6\enum,                 "0",            0,  %Disabled%
+HKR,Ndi\params\*TCPConnectionOffloadIPv6\enum,                 "1",            0,  %Enabled%
+HKR,,*TCPConnectionOffloadIPv6,0,"1"
 ; English (default)
 
 [Strings]
