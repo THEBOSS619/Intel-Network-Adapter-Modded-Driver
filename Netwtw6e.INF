@@ -4563,6 +4563,13 @@ HKR,Ndi\params\*UdpRsc,                            Default,        0, "1"
 HKR,Ndi\params\*UdpRsc\enum,                       "0",            0, %Disabled%
 HKR,Ndi\params\*UdpRsc\enum,                       "1",            0, %Enabled%
 HKR,,*UdpRsc,0,"1"
+HKR, Ndi\Params\*NumRssQueues,                  ParamDesc,      0, %NumRssQueues%
+HKR, Ndi\Params\*NumRssQueues,                  Type,           0, "enum"
+HKR, Ndi\Params\*NumRssQueues,                  Default,        0, "4"
+HKR, Ndi\Params\*NumRssQueues\Enum,             "1",            0, %1Queue%
+HKR, Ndi\Params\*NumRssQueues\Enum,             "2",            0, %2Queue%
+HKR, Ndi\Params\*NumRssQueues\Enum,             "4",            0, %4Queue%
+HKR,,*NumRssQueues,0,"4"
 ; English (default)
 
 [Strings]
