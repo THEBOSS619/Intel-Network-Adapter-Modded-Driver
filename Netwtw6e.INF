@@ -4428,6 +4428,14 @@ HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "8192",        0, "2. 8KB
 HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "16384",        0, "3. 16KB
 HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "32768",        0, "4. 32KB
 HKR, Ndi\Params\GsoMaxxOffloadSize\enum,              "65536",       0, "5. 64KB
+HKR, Ndi\Params\*MaxDpcTime,              ParamDesc,  0, DPC Driver Timeout
+HKR, Ndi\Params\*MaxDpcTime,              Type,       2, "enum"
+HKR, Ndi\Params\*MaxDpcTime,              Default,    2, "20"
+HKR, Ndi\Params\*MaxDpcTime,              Optional,   2, "20"
+HKR, Ndi\Params\*MaxDpcTime\enum,         "20",        0, Default Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "10",        0, Short Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "30",        0, Medium Timeout
+HKR, Ndi\Params\*MaxDpcTime\enum,         "40",        0, Long Timeout
 ; English (default)
 
 [Strings]
