@@ -481,6 +481,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_GaP_200_BE_2x2_WinT.HW]
@@ -509,6 +510,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_MtP2_202_BE_2x2_WinT.HW]
@@ -537,6 +539,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_MtP2_1730x_BE_2x2_WinT.HW]
@@ -565,6 +568,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_GaP_1775w_BE_2x2_WinT.HW]
@@ -593,6 +597,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_GaP_1775x_BE_2x2_WinT.HW]
@@ -621,6 +626,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_WhP2_211_BE_2x2_WinT.HW]
@@ -649,6 +655,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_SpP_213_BE_2x2_WinT.HW]
@@ -677,6 +684,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_SpP_1735x_BE_2x2_WinT.HW]
@@ -705,6 +713,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_WhP2_1775i_BE_2x2_WinT.HW]
@@ -733,6 +742,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_WhP2_1775s_BE_2x2_WinT.HW]
@@ -761,6 +771,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SCP_FmP2_201_BE_2x2_WinT.HW]
@@ -789,6 +800,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SCP_WhP2_211_BE_2x2_WinT.HW]
@@ -817,6 +829,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SCP_SpP_213_BE_2x2_WinT.HW]
@@ -845,6 +858,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SCP_SpP_1735x_BE_2x2_WinT.HW]
@@ -873,6 +887,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_FmP2_1750s_BE_2x2_WinT.HW]
@@ -901,6 +916,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_FmP2_1750i_BE_2x2_WinT.HW]
@@ -929,6 +945,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_WhP2_1775i_BE_2x2_WinT.HW]
@@ -957,6 +974,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_WhP2_1775s_BE_2x2_WinT.HW]
@@ -981,6 +999,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1008,6 +1027,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1035,6 +1055,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1062,6 +1083,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1089,6 +1111,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1116,6 +1139,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1143,6 +1167,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1170,6 +1195,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1197,6 +1223,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1224,6 +1251,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1251,6 +1279,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1278,6 +1307,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1305,6 +1335,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1332,6 +1363,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1359,6 +1391,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1386,6 +1419,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1413,6 +1447,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -1440,6 +1475,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -2095,6 +2131,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_FmP2_201_BE_2x2_WinT.HW]
@@ -2123,6 +2160,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_FmP2_1750s_BE_2x2_WinT.HW]
@@ -2151,6 +2189,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_18_WinT,CopyFiles_IHV_Router_18_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_FmP2_1750i_BE_2x2_WinT.HW]
@@ -2175,6 +2214,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -2202,6 +2242,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -2229,6 +2270,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_18_WinA,CopyFiles_IHV_Router_18_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -2756,6 +2798,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_BLZ_GfP2_211_AX_6G_2x2_WinT.HW]
@@ -2784,6 +2827,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_GfP2_1675s_AX_6G_2x2_WinT.HW]
@@ -2812,6 +2856,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_BLZ_GfP2_1675i_AX_6G_2x2_WinT.HW]
@@ -2840,6 +2885,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SCP_GfP2_211_AX_6G_2x2_WinT.HW]
@@ -2868,6 +2914,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_GfP2_1675s_AX_6G_2x2_WinT.HW]
@@ -2896,6 +2943,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_16_WinT,CopyFiles_IHV_Router_16_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SCP_GfP2_1675i_AX_6G_2x2_WinT.HW]
@@ -3381,6 +3429,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SLR_TyP_210_AX_6G_2x2_WinT.HW]
@@ -3409,6 +3458,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_TyP_1675w_AX_6G_2x2_WinT.HW]
@@ -3437,6 +3487,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_TyP_1675x_AX_6G_2x2_WinT.HW]
@@ -3465,6 +3516,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SLR_GfP2_211_AX_6G_2x2_WinT.HW]
@@ -3493,6 +3545,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_SLR_GfP4_411_AX_6G_2x2_WinT.HW]
@@ -3521,6 +3574,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_GfP2_1675s_AX_6G_2x2_WinT.HW]
@@ -3549,6 +3603,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_GfP2_1675i_AX_6G_2x2_WinT.HW]
@@ -3577,6 +3632,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_GfP4_1690s_AX_6G_2x2_WinT.HW]
@@ -3605,6 +3661,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinT.HW]
@@ -3633,6 +3690,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_MAG_GfP2_211_AX_6G_2x2_WinT.HW]
@@ -3661,6 +3719,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_GEN_MAG_GfP4_411_AX_6G_2x2_WinT.HW]
@@ -3689,6 +3748,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_MAG_GfP2_1675s_AX_6G_2x2_WinT.HW]
@@ -3717,6 +3777,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_MAG_GfP2_1675i_AX_6G_2x2_WinT.HW]
@@ -3745,6 +3806,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_MAG_GfP4_1690s_AX_6G_2x2_WinT.HW]
@@ -3773,6 +3835,7 @@ BusType              = 5    ; PCI bus
 CopyFiles            = CopyFiles_Driver_14_WinT,CopyFiles_IHV_Router_14_WinT
 *IfType              = 71   ; IF_TYPE_IEEE80211
 *MediaType           = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
 
 [Install_RIV_MAG_GfP4_1690i_AX_6G_2x2_WinT.HW]
@@ -3797,6 +3860,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -3824,6 +3888,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -3851,6 +3916,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -3878,6 +3944,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -3905,6 +3972,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
@@ -3932,6 +4000,7 @@ BusType                   = 5    ; PCI bus
 CopyFiles                 = CopyFiles_Driver_14_WinA,CopyFiles_IHV_Router_14_WinA
 *IfType                   = 71   ; IF_TYPE_IEEE80211
 *MediaType                = 16   ; NdisMediumNative802_11
+AddReg               = Expose_Settings
 *PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
 NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
 *IfConnectorPresent       = 1    ; BOOLEAN
