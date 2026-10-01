@@ -4613,6 +4613,14 @@ HKR,Ndi\params\*EncapsulatedPacketTaskOffload,                      Default,    
 HKR,Ndi\params\*EncapsulatedPacketTaskOffload\enum,                 "0",            0,  %Disabled%
 HKR,Ndi\params\*EncapsulatedPacketTaskOffload\enum,                 "1",            0,  %Enabled%
 HKR,,*EncapsulatedPacketTaskOffload,0,"1"
+HKR, Ndi\Params\EnableChLoad4ApSelection,      ParamDesc,   0, %AP_CHANNEL_LOAD_USAGE%
+HKR, Ndi\Params\EnableChLoad4ApSelection,      Type,        2, "enum"
+HKR, Ndi\Params\EnableChLoad4ApSelection,      Default,     2, "1" ; enabled
+HKR, Ndi\Params\EnableChLoad4ApSelection,      Optional,    2, "0"
+HKR, Ndi\Params\EnableChLoad4ApSelection\enum, "0",         0, %DISABLED_STR%
+HKR, Ndi\Params\EnableChLoad4ApSelection\enum, "1",         0, %ENABLED_STR%
+
+
 ; English (default)
 
 [Strings]
