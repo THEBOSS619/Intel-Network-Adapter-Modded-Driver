@@ -4747,6 +4747,13 @@ HKR, Ndi\Params\HumanProximityDetection,        type,       0, "enum"
 HKR, Ndi\Params\HumanProximityDetection,        default,    0, "0"
 HKR, Ndi\Params\HumanProximityDetection\Enum,   "0",        0, %AUTO_STR%
 HKR, Ndi\Params\HumanProximityDetection\Enum,   "1",        0, %DISABLED_STR%
+HKR, Ndi\params\*NdisPoll,       ParamDesc,            0, "%NdisPollMode%"
+HKR, Ndi\params\*NdisPoll,       Type,                 0, "enum"
+HKR, Ndi\params\*NdisPoll,       Default,              0, "1"
+HKR, Ndi\params\*NdisPoll,       Optional,             0, "0"
+HKR, Ndi\params\*NdisPoll\enum,  "0",                  0, %Disabled%
+HKR, Ndi\params\*NdisPoll\enum,  "1",                  0, %Enabled%
+HKR,,*NdisPoll,0,"1"
 
 ; English (default)
 
