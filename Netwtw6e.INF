@@ -51,6 +51,26 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1775s_2x2_BE%   = Install_RIV_BLZ_WhP2_1775s_BE_2x2_WinT , PCI\VEN_8086&DEV_4D40&SUBSYS_17761A56 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_4D40&SUBSYS_41108086 ; BE
 %NIC_213_2x2_BE%     = Install_GEN_BLZ_SpP_213_BE_2x2_WinT , PCI\VEN_8086&DEV_4D40&SUBSYS_43148086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_00E08086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_00E48086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_00E88086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_00EC8086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_01108086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_01148086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_01188086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_011C8086 ; BE
+%NIC_213_2x2_BE%     = Install_GEN_SCP_SpP_213_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_03148086 ; BE
+%NIC_221_2x2_AX_6G%  = Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_05148086 ; AX_6G
+%NIC_1735x_2x2_BE%   = Install_GEN_SCP_SpP_1735x_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_17361A56 ; BE
+%NIC_1750s_2x2_BE%   = Install_RIV_SCP_FmP2_1750s_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_17711A56 ; BE
+%NIC_1750i_2x2_BE%   = Install_RIV_SCP_FmP2_1750i_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_17721A56 ; BE
+%NIC_1775i_2x2_BE%   = Install_RIV_SCP_WhP2_1775i_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_17751A56 ; BE
+%NIC_1775s_2x2_BE%   = Install_RIV_SCP_WhP2_1775s_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_17761A56 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_40E08086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_41108086 ; BE
+%NIC_213_2x2_BE%     = Install_GEN_SCP_SpP_213_BE_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_43148086 ; BE
+%NIC_221_2x2_AX_6G%  = Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinT , PCI\VEN_8086&DEV_6E70&SUBSYS_45148086 ; AX_6G
+
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_01108086 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_01148086 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinT , PCI\VEN_8086&DEV_7740&SUBSYS_01188086 ; BE
@@ -271,6 +291,26 @@ CatalogFile          = Netwtw6e.cat
 %NIC_1775s_2x2_BE%   = Install_RIV_BLZ_WhP2_1775s_BE_2x2_WinA , PCI\VEN_8086&DEV_4D40&SUBSYS_17761A56 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_4D40&SUBSYS_41108086 ; BE
 %NIC_213_2x2_BE%     = Install_GEN_BLZ_SpP_213_BE_2x2_WinA , PCI\VEN_8086&DEV_4D40&SUBSYS_43148086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_00E08086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_00E48086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_00E88086 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_00EC8086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_01108086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_01148086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_01188086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_011C8086 ; BE
+%NIC_213_2x2_BE%     = Install_GEN_SCP_SpP_213_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_03148086 ; BE
+%NIC_221_2x2_AX_6G%  = Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_05148086 ; AX_6G
+%NIC_1735x_2x2_BE%   = Install_GEN_SCP_SpP_1735x_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_17361A56 ; BE
+%NIC_1750s_2x2_BE%   = Install_RIV_SCP_FmP2_1750s_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_17711A56 ; BE
+%NIC_1750i_2x2_BE%   = Install_RIV_SCP_FmP2_1750i_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_17721A56 ; BE
+%NIC_1775i_2x2_BE%   = Install_RIV_SCP_WhP2_1775i_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_17751A56 ; BE
+%NIC_1775s_2x2_BE%   = Install_RIV_SCP_WhP2_1775s_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_17761A56 ; BE
+%NIC_201_2x2_BE%     = Install_GEN_SCP_FmP2_201_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_40E08086 ; BE
+%NIC_211_2x2_BE%     = Install_GEN_SCP_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_41108086 ; BE
+%NIC_213_2x2_BE%     = Install_GEN_SCP_SpP_213_BE_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_43148086 ; BE
+%NIC_221_2x2_AX_6G%  = Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA , PCI\VEN_8086&DEV_6E70&SUBSYS_45148086 ; AX_6G
+
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_7740&SUBSYS_01108086 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_7740&SUBSYS_01148086 ; BE
 %NIC_211_2x2_BE%     = Install_GEN_BLZ_WhP2_211_BE_2x2_WinA , PCI\VEN_8086&DEV_7740&SUBSYS_01188086 ; BE
@@ -846,6 +886,31 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.Services
 AddService           = Netwtw20, 2,NIC_Service_20_WinT,Common_EventLog_20_WinT
 
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinT]
+AddReg               = Expose_Settings
+Include              = netvwifibus.inf
+Include = pci.inf
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+Needs                = VWiFiBus.CopyFiles
+DelReg               = DelReg_Common_20
+AddReg               = Reg_Common_20,Reg_Common_WPP_20,Reg_NDI_20,Reg_NDI_INT_WDI_20,Reg_IHV_Router_20,Reg_EnableChLoad4ApSelection_20,Reg_2x2_20,Reg_NDI_2x2_20,Reg_NDI_AX_20,Reg_NDI_6G_20,Reg_AX_6G_20,Reg_6E_20,Reg_NDI_WIFI_SENSING_20,Reg_NIC_221_2x2_AX_6G
+Characteristics      = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
+BusType              = 5    ; PCI bus
+CopyFiles            = CopyFiles_Driver_20_WinT,CopyFiles_IHV_Router_20_WinT
+*IfType              = 71   ; IF_TYPE_IEEE80211
+*MediaType           = 16   ; NdisMediumNative802_11
+*PhysicalMediaType   = 9    ; NdisPhysicalMediumNative802_11
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinT.HW]
+Include              = netvwifibus.inf
+Needs                = VWiFiBus.PnPFilterRegistration.HW
+AddReg               = Reg_DMA_Remapping_HW_20,MSI_NDIS_scorpius_legacy.reg_20
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinT.Services]
+Include              = netvwifibus.inf
+Needs                = VWiFiBus.Services
+AddService           = Netwtw20, 2,NIC_Service_20_WinT,Common_EventLog_20_WinT
+
 [Install_GEN_SCP_SpP_1735x_BE_2x2_WinT]
 AddReg               = Expose_Settings
 Include              = netvwifibus.inf
@@ -1185,6 +1250,34 @@ AddReg               = Reg_DMA_Remapping_HW_20,MSI_NDIS_blazar.reg_20
 AddService           = Netwaw20, 2,NIC_Service_20_WinA,Common_EventLog_20_WinA
 
 [Install_GEN_BLZ_SpP_213_BE_2x2_WinA.Wdf]
+KmdfService          = Netwaw20,Wdf_20
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA]
+AddReg               = Expose_Settings
+DelReg                    = DelReg_Common_20
+AddReg                    = Reg_Common_20,Reg_Common_WPP_20,Reg_NDI_20,Reg_NDI_INT_NETA_20,Reg_IHV_Router_20,Reg_NETA_Specific_20,Reg_EnableChLoad4ApSelection_20,Reg_2x2_20,Reg_NDI_2x2_20,Reg_NDI_AX_20,Reg_NDI_6G_20,Reg_AX_6G_20,Reg_6E_20,Reg_NDI_WIFI_SENSING_20,Reg_NIC_221_2x2_AX_6G
+Characteristics           = 0x84 ; NCF_HAS_UI, NCF_PHYSICAL
+BusType                   = 5    ; PCI bus
+CopyFiles                 = CopyFiles_Driver_20_WinA,CopyFiles_IHV_Router_20_WinA
+*IfType                   = 71   ; IF_TYPE_IEEE80211
+*MediaType                = 16   ; NdisMediumNative802_11
+*PhysicalMediaType        = 9    ; NdisPhysicalMediumNative802_11
+NumberOfNetworkInterfaces = 5    ; For WIFI DIRECT DEVICE AND ROLE ADAPTER
+*IfConnectorPresent       = 1    ; BOOLEAN
+*ConnectionType           = 1    ; NET_IF_CONNECTION_TYPE
+*DirectionType            = 0    ; NET_IF_DIRECTION_TYPE
+*AccessType               = 2    ; NET_IF_ACCESS_TYPE
+*HardwareLoopback         = 0    ; BOOLEAN
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA.HW]
+Include = pci.inf
+Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
+AddReg               = Reg_DMA_Remapping_HW_20,MSI_NDIS_scorpius.reg_20
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA.Services]
+AddService           = Netwaw20, 2,NIC_Service_20_WinA,Common_EventLog_20_WinA
+
+[Install_GEN_SCP_LzP2_221_AX_6G_2x2_WinA.Wdf]
 KmdfService          = Netwaw20,Wdf_20
 
 [Install_GEN_BLZ_SpP_1735x_BE_2x2_WinA]
@@ -1693,6 +1786,16 @@ HKR,Ndi\IHVExtensions, ExtensibilityDLL, 0, "%13%\IntelIHVRouter20.dll"
 [Wdf_20]
 KmdfLibraryVersion   = 1.29
 
+[Reg_NDI_AX_20]
+HKR, Ndi\Params\IEEE11nMode,                   ParamDesc,   0, %11N_AX_MODE%
+HKR, Ndi\Params\IEEE11nMode,                   Type,        0, "enum"
+HKR, Ndi\Params\IEEE11nMode,                   Default,     0, "3"
+HKR, Ndi\Params\IEEE11nMode,                   Optional,    0, "0"
+HKR, Ndi\Params\IEEE11nMode\enum,              "0",         0, "1. "%DISABLED_STR%
+HKR, Ndi\Params\IEEE11nMode\enum,              "1",         0, "2. "%HT_ENABLED_STR%
+HKR, Ndi\Params\IEEE11nMode\enum,              "2",         0, "3. "%VHT_ENABLED_STR%
+HKR, Ndi\Params\IEEE11nMode\enum,              "3",         0, "4. "%11AX_ENABLED_STR%
+
 [Reg_NDI_BE_20_Default_BE]
 HKR, Ndi\Params\IEEE11nMode,                   ParamDesc,   0, %11N_BE_MODE%
 HKR, Ndi\Params\IEEE11nMode,                   Type,        0, "enum"
@@ -2109,6 +2212,10 @@ HKR,,DriverDesc,0,%NIC_1775s_2x2_BE%
 [Reg_NIC_201_2x2_BE]
 HKR,,AdapterModel,0,%NIC_201_2x2_BE%
 HKR,,DriverDesc,0,%NIC_201_2x2_BE%
+
+[Reg_NIC_221_2x2_AX_6G]
+HKR,,AdapterModel,0,%NIC_221_2x2_AX_6G%
+HKR,,DriverDesc,0,%NIC_221_2x2_AX_6G%
 
 [Reg_NIC_1750s_2x2_BE]
 HKR,,AdapterModel,0,%NIC_1750s_2x2_BE%
@@ -4802,6 +4909,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -4944,6 +5052,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5087,6 +5196,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5230,6 +5340,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5373,6 +5484,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5516,6 +5628,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5659,6 +5772,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5802,6 +5916,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -5945,6 +6060,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6088,6 +6204,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6231,6 +6348,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6374,6 +6492,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6517,6 +6636,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6660,6 +6780,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6803,6 +6924,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -6946,6 +7068,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7089,6 +7212,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7232,6 +7356,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7375,6 +7500,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7518,6 +7644,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7661,6 +7788,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7804,6 +7932,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -7947,6 +8076,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -8090,6 +8220,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -8233,6 +8364,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -8376,6 +8508,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
@@ -8519,6 +8652,7 @@ NdisPollMode             = "NDIS Poll Mode"
 AP_CHANNEL_LOAD_USAGE        = "Channel-Load usage for AP Selection"
 NIC_1750i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750i 320MHz (BE201NGW)"
 NIC_1750s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1750s 320MHz (BE201D2W)"
+NIC_221_2x2_AX_6G            = "Intel(R) Ultra Killer(R) Wi-Fi 6E AX221 160MHz"
 NIC_201_2x2_BE               = "Intel Ultra Killer(R) 7 BE201 320MHz"
 NIC_1775s_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775s 320MHz (BE211D2W)"
 NIC_1775i_2x2_BE             = "Intel Ultra Killer(R) Wi-Fi 7 BE1775i 320MHz (BE211NGW)"
