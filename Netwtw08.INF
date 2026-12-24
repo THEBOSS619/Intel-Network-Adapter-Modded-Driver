@@ -22,7 +22,7 @@ Compatible           = 1
 Class                = net
 ClassGUID            = {4d36e972-e325-11ce-bfc1-08002be10318}
 Provider             = %PROVIDER_NAME%
-DriverVer            = 10/25/2026,24.90.0.3 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
+DriverVer            = 12/10/2026,24.100.0.3 ;DATE HAS TO BE IN FOLLOWING FORMAT MM/DD/YYYY
 PnPLockdown          = 1
 CatalogFile          = Netwtw6e.cat
 
@@ -1477,7 +1477,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_solar.reg_14
 
-
+[Install_GEN_SLR_HrP2_201_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_SLR_HrP2_201_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1514,7 +1515,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_solar.reg_14
 
-
+[Install_GEN_SLR_HrP1_101_AX_no_160_1x1_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_SLR_HrP1_101_AX_no_160_1x1_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1551,7 +1553,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_solar.reg_14
 
-
+[Install_GEN_SLR_JnP_203_AX_no_160_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_SLR_JnP_203_AX_no_160_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1588,7 +1591,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_solar.reg_14
 
-
+[Install_RIV_SLR_HrP2_1650s_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_RIV_SLR_HrP2_1650s_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1625,7 +1629,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_solar.reg_14
 
-
+[Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_RIV_SLR_HrP2_1650i_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1662,7 +1667,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_magnetar.reg_14
 
-
+[Install_GEN_MAG_HrP2_201_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_MAG_HrP2_201_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1699,7 +1705,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_magnetar.reg_14
 
-
+[Install_GEN_MAG_HrP1_101_AX_no_160_1x1_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_MAG_HrP1_101_AX_no_160_1x1_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1736,7 +1743,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_magnetar.reg_14
 
-
+[Install_GEN_MAG_JnP_203_AX_no_160_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_MAG_JnP_203_AX_no_160_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1773,7 +1781,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_magnetar.reg_14
 
-
+[Install_RIV_MAG_HrP2_1650s_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_RIV_MAG_HrP2_1650s_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1810,7 +1819,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               = Reg_DMA_Remapping_HW_14,MSI_NDIS_magnetar.reg_14
 
-
+[Install_RIV_MAG_HrP2_1650i_AX_2x2_WinT_non_6e.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_RIV_MAG_HrP2_1650i_AX_2x2_WinT_non_6e.Services]
 AddReg               = Expose_Settings
@@ -1836,7 +1846,81 @@ LoadOrderGroup       = NDIS
 HKR,"DMA Management","RemappingSupported",0x00010001,1
 HKR,"DMA Management","RemappingFlags",0x00010001,1
 
+[WiFi_AutoLogger_Inst]
+Start                 = 1
+MaxFileSize           = 8
+BufferSize            = 50
+ClockType             = 1
+FileMax               = 4
+FileName              = "%%DriverData%%\WifiDriverIHVSession.etl"
+LogFileMode           = 2
+MaximumBuffers        = 10
+MinimumBuffers        = 2
+AddAutoLoggerProvider = {7D55FE6F-EAC4-49DA-8F47-CC7B4EF3F172},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {04835337-59F0-4ED5-B552-8DBD0E528FD9},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {6AE0AA38-F827-46C0-8C4C-A32ABF4C175D},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {71BC4141-CF9B-4B85-815B-7891424F9DE8},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {13F911C5-F20B-44B7-91D1-3B4A926EC3EE},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {DE877B6F-712B-42A6-A06D-F10BF9B8BB8C},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {0FACA5CB-6060-457E-B228-D12F0E4D280A},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {6B71976C-97EF-4946-861A-B00994DE0939},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {7A6E6362-F70A-456A-B765-ECB98E5C63C7},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {3845FDE5-2F2B-43AA-B78B-742B6364A2EC},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {FB2CF4C2-1FC9-4D49-901A-60B426C4A7A6},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {FF730A61-F14F-4F4A-9FEF-D5222F169737},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {ECC34691-A263-43AF-8863-CBD383025D11},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {4E6E67D4-B87A-4654-818F-DE5C7CA11A04},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {DCAC780D-2DB2-43FD-95EF-F2F01B250530},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {460722B7-0C89-48D1-997D-DC352D990BCB},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {45A06657-5750-47CE-A2AB-D9EFC89C7932},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {030049D6-0C86-47AA-91A7-4E1DD52CF571},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {67DD83E2-051D-4D07-A6A0-0AF726C02163},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {FA2456C4-85C1-487B-92E8-461567A70D57},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {939365A8-3771-4791-A0CE-D542EAC1B2EA},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {B24C5278-100A-49E0-9133-D0987DA71DE3},AutoLoggerProvider_Inst_2
+AddAutoLoggerProvider = {EC3F4BF1-E2E6-4EBB-937F-ABB22A7568CB},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {B1C6A36E-49F8-480F-9C41-ABA3E6CF7635},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {3C94F476-91B0-4F22-8687-925C2DA5FB49},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {431BACD7-33F3-410E-B6DD-54FE6C6AB4C9},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {19A34C92-CB6D-46BC-AE0E-9983C966BE86},AutoLoggerProvider_Inst_3
+AddAutoLoggerProvider = {E7AD1A85-B112-418C-8BC5-D75B3D6C4330},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {61AEF8A0-878B-46CA-87F6-64E7D58A2A95},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {E14EA266-FA36-415A-83ED-7482BC8D8EC7},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {4D9C3E2F-5ED3-4DE7-83D1-FC2061AC7D01},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {794E231D-349E-4CD0-AAD5-D067B01C7F07},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {411C4950-F958-4068-BABD-A197472DD6F0},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {3C83EFD6-AF5E-4D99-A04B-9F526A6D6412},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {E6FEA6FF-E9D6-4A73-8F35-35B426C5584B},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {3540DA01-6900-4A5B-A384-6A004DE4C5B4},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {E05B9662-F9E7-4338-89A5-C54815C82791},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {64B45C89-E5A7-4AC5-ACD4-0C638584BFD6},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {D18B1F60-D9C4-4E0B-813F-781FDCFF04E6},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {DFC96C3D-045C-4C09-8670-00782F09CDD9},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {A9ED464B-4A32-4585-A27C-CB5ED464EC29},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {91270A90-13CC-45C3-8D64-108876E7302C},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {2B5E730B-9A6C-492A-B8DB-0E3B1B0EC064},AutoLoggerProvider_Inst_default
+AddAutoLoggerProvider = {24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD},AutoLoggerProvider_Inst_default
 
+
+[AutoLoggerProvider_Inst_default]
+Enabled              = 1
+EnableLevel          = 0x3
+EnableFlags          = 0xffff
+Status               = 0x0
+
+
+[AutoLoggerProvider_Inst_2]
+Enabled              = 1
+EnableLevel          = 0x3
+EnableFlags          = 0x1fff
+Status               = 0x0
+
+
+[AutoLoggerProvider_Inst_3]
+Enabled              = 1
+EnableLevel          = 0x3
+EnableFlags          = 0x1
+Status               = 0x0
 
 [CopyFiles_Driver_14_WinT_non_6e]
 Netwtw14.sys,,,2
@@ -2398,7 +2482,8 @@ Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               =  Reg_DMA_Remapping_HW_10,MSI_NDIS_quasar.reg_10
 
 
-
+[Install_GEN_QSR_HrP2_201_AX_2x2_WinT.Events]
+AddAutoLogger = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_GEN_QSR_HrP2_201_AX_2x2_WinT.Services]
 AddReg               = Expose_Settings
@@ -2520,7 +2605,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               =  Reg_DMA_Remapping_HW_10,MSI_NDIS_quasar.reg_10
 
-
+[Install_GEN_QSR_HrP1_101_AX_no_160_1x1_WinT.Events]
+AddAutoLogger = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 
 [Install_GEN_QSR_HrP1_101_AX_no_160_1x1_WinT.Services]
@@ -2602,7 +2688,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               =  Reg_DMA_Remapping_HW_10,MSI_NDIS_quasar.reg_10
 
-
+[Install_GEN_QSR_JnP_203_AX_no_160_2x2_WinT.Events]
+AddAutoLogger = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 
 [Install_GEN_QSR_JnP_203_AX_no_160_2x2_WinT.Services]
@@ -2766,7 +2853,8 @@ Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW,
 Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               =  Reg_DMA_Remapping_HW_10,MSI_NDIS_quasar.reg_10
 
-
+[Install_RIV_QSR_HrP2_1650s_AX_2x2_WinT.Events]
+AddAutoLogger = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 
 [Install_RIV_QSR_HrP2_1650s_AX_2x2_WinT.Services]
@@ -2808,7 +2896,8 @@ Needs                = VWiFiBus.PnPFilterRegistration.HW
 AddReg               =  Reg_DMA_Remapping_HW_10,MSI_NDIS_quasar.reg_10
 
 
-
+[Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT.Events]
+AddAutoLogger = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
 
 [Install_RIV_QSR_HrP2_1650i_AX_2x2_WinT.Services]
 AddReg               = Expose_Settings
