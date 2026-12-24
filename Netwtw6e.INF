@@ -1772,19 +1772,19 @@ AddAutoLoggerProvider = {2B5E730B-9A6C-492A-B8DB-0E3B1B0EC064},AutoLoggerProvide
 AddAutoLoggerProvider = {24C2E036-4FFC-D967-9DC0-8D3ADFAA0DCD},AutoLoggerProvider_Inst_default
 
 [AutoLoggerProvider_Inst_default]
-Enabled              = 1
+Enabled              = 0
 EnableLevel          = 0x3
 EnableFlags          = 0xffff
 Status               = 0x0
 
 [AutoLoggerProvider_Inst_2]
-Enabled              = 1
+Enabled              = 0
 EnableLevel          = 0x3
 EnableFlags          = 0x1fff
 Status               = 0x0
 
 [AutoLoggerProvider_Inst_3]
-Enabled              = 1
+Enabled              = 0
 EnableLevel          = 0x3
 EnableFlags          = 0x1
 Status               = 0x0
