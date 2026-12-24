@@ -4204,6 +4204,9 @@ Include = pci.inf
 Needs   = PciIoSpaceNotRequired.HW, PciSriovSupported.HW, PciD3ColdSupported.HW, PciForceSBR.HW, PciASPMOptIn.HW, PciAtomicsOptIn.HW, PciExtraSettleTimeRequired.HW, PciIgnoreErrorsDuringPLDR.HW, PciBridgeUseNativeWakeInfo.HW, PciRecoveryEnabled.HW
 AddReg               = MSI_NDIS_solar.reg_14
 
+[Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA.Events]
+AddAutoLogger        = WifiDriverIHVSession,{0ac9aa0b-fb21-407f-9093-440625276142},WiFi_AutoLogger_Inst
+
 [Install_RIV_SLR_GfP4_1690i_AX_6G_2x2_WinA.Services]
 AddService           = Netwaw14, 2,NIC_Service_14_WinA,Common_EventLog_14_WinA
 
